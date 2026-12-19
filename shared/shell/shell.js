@@ -25,9 +25,17 @@ export function createShell({ title, subtitle, credit, scenes, onCover, beforeSt
   const view = segmented([['3d', '立体图'], ['flat', '平面图']], '3d', (v) => shell.setFlat(v === 'flat'));
   const bLabels = toggle(labelsName, true, (v) => { shell.labels = v; emit('labels', v); }, { icon: 'label' });
   const bReset = button('重置', () => emit('reset'), { icon: 'reset' });
+  let bigOn = false;
+  try { bigOn = localStorage.getItem('dl_big') === '1'; } catch {}
+  if (bigOn) document.documentElement.classList.add('big');
+  const bBig = toggle('大屏', bigOn, (v) => {
+    document.documentElement.classList.toggle('big', v);
+    try { localStorage.setItem('dl_big', v ? '1' : '0'); } catch {}
+    emit('layout');
+  }, { icon: 'big' });
   const bFull = button('全屏', fullscreen.toggle, { icon: 'full' });
   fullscreen.onChange(() => bFull.set(fullscreen.on ? '退出' : '全屏', 'full'));
-  const bar = h('nav.bar', null, solo ? null : button('目录', () => shell.cover(true), { icon: 'menu' }), bPrev, dots, bNext, h('div.spring'), view, bLabels, bReset, bFull);
+  const bar = h('nav.bar', null, solo ? null : button('目录', () => shell.cover(true), { icon: 'menu' }), bPrev, dots, bNext, h('div.spring'), view, bLabels, bReset, bBig, bFull);
 
   const sub = h('div.sub', null, '正在打开……');
   const cover = h('section.cover.show', null,

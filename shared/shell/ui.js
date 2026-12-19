@@ -26,6 +26,7 @@ export const ICON = {
   full: P('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>'),
   flat: P('<rect x="3" y="6" width="18" height="12"/><path d="M9 6v12M15 6v12M3 12h18"/>'),
   globe: P('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.500 3 3.500 15 0 18M12 3c-3.500 3-3.500 15 0 18"/>'),
+  big: P('<rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>'),
 };
 
 /** 按钮。kind：primary 为主按钮；color 给出色点 */

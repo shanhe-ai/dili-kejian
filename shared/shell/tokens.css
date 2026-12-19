@@ -1,25 +1,26 @@
-/* 全套课件共用的设计变量。1rem = 1080p 下的 10px，随屏幕等比放大，4K 下自动是两倍。 */
+/* 全套课件共用的设计变量：默认采用现代桌面/网页精致阅读比例，切换 html.big 时恢复教室大屏放大字号 */
 :root {
-  /* 夜空：立体场景的底色 */
-  --sky-0: #050a16;
-  --sky-1: #0b1529;
-  --surface: #14213a;
-  --surface-2: #1e2f50;
-  --surface-3: #2a3f68;
-  --line: rgba(158, 188, 232, .22);
-  --text: #f3f7fd;
-  --text-2: #b9c8df;
+  /* 深空与毛玻璃层级 */
+  --sky-0: #050914;
+  --sky-1: #0a1122;
+  --surface: rgba(15, 24, 43, .82);
+  --surface-2: rgba(24, 38, 64, .84);
+  --surface-3: rgba(36, 55, 90, .94);
+  --line: rgba(158, 188, 232, .16);
+  --line-hi: rgba(158, 188, 232, .30);
+  --text: #f1f5fc;
+  --text-2: #9ab0cc;
 
   /* 图纸：课本平面示意图的底色 */
-  --paper: #f5f8fb;
+  --paper: #f6f8fb;
   --ink: #1c2b40;
   --ink-2: #56677f;
   --sea: #d8ebf6;
 
-  /* 主操作：阳光色，一屏只给一个主按钮 */
-  --accent: #ffc846;
-  --accent-press: #f0b020;
-  --on-accent: #231a02;
+  /* 主操作：柔和暖金色，一屏只给一个主按钮 */
+  --accent: #f5c451;
+  --accent-press: #e3b03a;
+  --on-accent: #1d1402;
 
   /* 地理含义固定的颜色，全部课件保持一致 */
   --lat: #ff9c5a;        /* 纬线、南北 */
@@ -34,28 +35,44 @@
   --team-a: #ff7a70;
   --team-b: #56a8ff;
 
-  /* 字号：正文不小于 28px（1080p） */
-  --fs-body: 3rem;
-  --fs-small: 2.8rem;
-  --fs-lead: 3.4rem;
-  --fs-title: 5.2rem;
-  --fs-figure: 7.6rem;
-  --lh: 1.5;
+  /* 默认精致排版比例 */
+  --fs-small: 2.25rem;
+  --fs-body: 2.45rem;
+  --fs-lead: 2.7rem;
+  --fs-title: 4.1rem;
+  --fs-figure: 6.2rem;
+  --lh: 1.6;
 
-  /* 触控与间距 */
-  --tap: 7.6rem;
-  --tap-lg: 8.8rem;
-  --gap: 1.6rem;
-  --radius: 1.4rem;
-  --radius-lg: 2.2rem;
+  /* 控件与间距 */
+  --tap: 6.0rem;
+  --tap-lg: 6.8rem;
+  --gap: 1.35rem;
+  --radius: 1.3rem;
+  --radius-lg: 1.9rem;
 
-  /* 版面：左讲右演 */
-  --brief-w: 56rem;
-  --bar-h: 10.8rem;
-  --edge: 4rem;
+  /* 版面：左讲右演（保持 58.4rem <= 60rem、9.4rem <= 10.8rem，与 3D 视口留白严丝合缝） */
+  --brief-w: 54rem;
+  --bar-h: 9.4rem;
+  --edge: 4.4rem;
 
   --ease: cubic-bezier(.2, .75, .25, 1);
   --fast: .16s;
-  --mid: .38s;
-  --font: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+  --mid: .36s;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+
+/* 教室大屏模式：放大字号和触控按钮，后排清晰可读 */
+html.big {
+  --fs-small: 2.75rem;
+  --fs-body: 2.95rem;
+  --fs-lead: 3.3rem;
+  --fs-title: 5.0rem;
+  --fs-figure: 7.4rem;
+  --lh: 1.5;
+  --tap: 7.4rem;
+  --tap-lg: 8.6rem;
+  --gap: 1.6rem;
+  --brief-w: 56rem;
+  --bar-h: 10.6rem;
+  --edge: 4rem;
 }
