@@ -1,0 +1,15 @@
+{
+  "title": "地球运动的地理意义 · 高中地理可视化课件",
+  "name": "地球运动的地理意义",
+  "output": "17-地球运动的地理意义.html",
+  "book": "高中选择性必修1",
+  "credit": "卫星影像：NASA；国际日界线走向：Natural Earth",
+  "omit": ["earth_day_january.jpg"],
+  "scenes": [
+    { "name": "自转和公转的特征", "chapter": "第一章 地球的运动", "section": "第一节 地球的自转和公转", "file": "scenes/s1-motion.js" },
+    { "name": "地方时和时区", "chapter": "第一章 地球的运动", "section": "第二节 地球运动的地理意义", "file": "scenes/s2-time.js" },
+    { "name": "日界线", "chapter": "第一章 地球的运动", "section": "第二节 地球运动的地理意义", "file": "scenes/s3-dateline.js", "omit": ["earth_night.jpg"] },
+    { "name": "昼夜长短的变化", "chapter": "第一章 地球的运动", "section": "第二节 地球运动的地理意义", "file": "scenes/s4-daylength.js" },
+    { "name": "正午太阳高度的变化", "chapter": "第一章 地球的运动", "section": "第二节 地球运动的地理意义", "file": "scenes/s5-noon.js" }
+  ]
+}

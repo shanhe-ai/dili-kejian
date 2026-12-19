@@ -1,0 +1,14 @@
+{
+  "title": "宇宙中的地球 · 初中地理可视化课件",
+  "name": "宇宙中的地球",
+  "output": "06-宇宙中的地球.html",
+  "book": "七年级上册",
+  "credit": "行星、月球、太阳和星系影像：NASA、USGS、STScI；星表：NASA HEASARC",
+  "omit": ["earth_day_january.jpg"],
+  "scenes": [
+    { "name": "从地球到银河系", "chapter": "第一章 地球", "section": "第一节 地球的宇宙环境", "file": "scenes/s1-cosmos.js" },
+    { "name": "太阳系八颗行星", "chapter": "第一章 地球", "section": "第一节 地球的宇宙环境", "file": "scenes/s2-planets.js", "omit": ["earth_night.jpg"] },
+    { "name": "地球为什么适合生命", "chapter": "第一章 地球", "section": "第一节 地球的宇宙环境", "file": "scenes/s3-life.js", "omit": ["earth_night.jpg"] },
+    { "name": "人类的太空探索", "chapter": "第一章 地球", "section": "第一节 地球的宇宙环境", "file": "scenes/s4-explore.js" }
+  ]
+}

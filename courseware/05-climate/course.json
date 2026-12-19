@@ -1,0 +1,18 @@
+{
+  "title": "气候 · 初中地理可视化课件",
+  "name": "气候",
+  "output": "05-气候.html",
+  "book": "七年级上册",
+  "credit": "气候与风场数据：NOAA、NASA；气候分类：Beck 等（2023），CC BY 4.0",
+  "omit": [
+    "earth_night.jpg"
+  ],
+  "scenes": [
+    {"name": "天气与气候", "chapter": "第四章 天气与气候", "section": "第四节 世界的气候", "omit": ["earth_day_january.jpg"], "file": "scenes/s1-weather.js"},
+    {"name": "读气候图判类型", "chapter": "第四章 天气与气候", "section": "第四节 世界的气候", "omit": ["earth_day_january.jpg"], "file": "scenes/s2-graph.js"},
+    {"name": "世界气候分布", "chapter": "第四章 天气与气候", "section": "第四节 世界的气候", "omit": ["earth_day_january.jpg"], "file": "scenes/s3-world.js"},
+    {"name": "影响气候的三个因素", "chapter": "第四章 天气与气候", "section": "第四节 世界的气候", "omit": ["earth_day_january.jpg"], "file": "scenes/s4-factors.js"},
+    {"name": "季风", "book": "七年级下册", "chapter": "第七章 我们生活的大洲——亚洲", "section": "第一节 自然环境", "file": "scenes/s5-monsoon.js"},
+    {"name": "全球变暖", "chapter": "第四章 天气与气候", "section": "第四节 世界的气候", "omit": ["earth_day_january.jpg"], "file": "scenes/s6-warming.js"}
+  ]
+}

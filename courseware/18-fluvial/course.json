@@ -1,0 +1,15 @@
+{
+  "title": "河流地貌 · 高中地理可视化课件",
+  "name": "河流地貌",
+  "output": "18-河流地貌.html",
+  "book": "高中选择性必修1",
+  "credit": "卫星影像：Landsat，USGS、NASA　高程和航空影像：USGS　河流模型为示意图",
+  "scenes": [
+    { "name": "河流怎样改造地表", "chapter": "第二章 地表形态的塑造", "section": "第三节 河流地貌的发育", "file": "scenes/s1-erosion.js" },
+    { "name": "河谷的演变", "chapter": "第二章 地表形态的塑造", "section": "第三节 河流地貌的发育", "file": "scenes/s2-valley.js" },
+    { "name": "凹岸和凸岸", "chapter": "第二章 地表形态的塑造", "section": "第三节 河流地貌的发育", "file": "scenes/s3-bend.js" },
+    { "name": "冲积扇", "chapter": "第二章 地表形态的塑造", "section": "第三节 河流地貌的发育", "file": "scenes/s4-fan.js" },
+    { "name": "河漫滩和三角洲", "chapter": "第二章 地表形态的塑造", "section": "第三节 河流地貌的发育", "file": "scenes/s5-delta.js" },
+    { "name": "河流地貌与聚落", "chapter": "第二章 地表形态的塑造", "section": "第三节 河流地貌的发育", "file": "scenes/s6-village.js" }
+  ]
+}

@@ -1,0 +1,65 @@
+name: 发布离线课件包
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '发布版本号（例如 v1.0.0）'
+        required: true
+        default: 'v1.0.0'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 运行单元测试
+        run: npm test
+
+      - name: 构建全部离线课件
+        run: npm run build
+
+      - name: 生成完整版 / 初中版 / 高中版离线压缩包
+        run: npm run package:release
+
+      - name: 发布到 GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.tag || github.ref_name }}
+        run: |
+          cat <<'EOF' > release/NOTES.md
+          ## 离线课件下载（解压即用，无需安装任何环境）
+
+          请按需下载下方对应的压缩包，**完整解压**后双击文件夹里的 `index.html` 即可离线打开：
+
+          - **`dili-kejian-all.zip`**：初高中完整版（20 套合集 + 100 个单知识点 + 完整目录）
+          - **`dili-kejian-junior.zip`**：初中版（七至八年级，11 套合集 + 51 个单知识点 + 初中目录）
+          - **`dili-kejian-senior.zip`**：高中版（必修一与选择性必修 1，9 套合集 + 49 个单知识点 + 高中目录）
+
+          > 提示：不要在压缩软件里直接双击打开，请先解压到电脑或 U 盘文件夹中。教室电脑如使用 360、QQ、搜狗浏览器，请切换到“极速模式”。
+          EOF
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" release/dili-kejian-*.zip --clobber
+          else
+            gh release create "$TAG" release/dili-kejian-*.zip \
+              --title "地理课件 $TAG" \
+              --notes-file release/NOTES.md
+          fi

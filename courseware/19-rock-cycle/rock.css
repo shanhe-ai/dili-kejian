@@ -1,0 +1,63 @@
+.stage-note.top { right: 3rem; top: 2.4rem; bottom: auto; padding: .6rem 1.6rem; border-radius: 1rem; background: rgba(5, 10, 22, .62); z-index: 2; }
+.flat-on .stage-note.top { background: none; color: var(--ink-2); right: 5rem; top: 4.4rem; }
+.flat-on .brief::before { right: 0; background: rgba(5, 10, 22, .94); }
+.verdict { text-wrap: pretty; } .verdict.say { font-weight: 500; font-size: var(--fs-body); }
+.verdict.say b { color: var(--accent); }
+/* 时间轴 */
+.tl { left: 1rem; right: 3rem; bottom: 2.4rem; height: 12.4rem; display: flex; align-items: center; background: rgba(13, 24, 44, .96); border-radius: var(--radius-lg); padding: 0 2.4rem 0 2rem; pointer-events: auto; z-index: 4; }
+.tl .btn { flex: none; } .tl-play.btn { width: 9rem; height: 9rem; border-radius: 50%; } .tl-play.btn svg { width: 4.6rem; height: 4.6rem; } .tl-back.btn { margin: 0 2.6rem 0 1.4rem; padding: 0 2rem; }
+.tl-main { flex: 1; min-width: 0; }
+.tl-track { position: relative; height: 7.6rem; touch-action: none; cursor: pointer; }
+.tl-seg { position: absolute; top: 0; bottom: 0; } .tl-seg::before { content: ""; position: absolute; left: .2rem; right: .2rem; top: 0; bottom: 0; border-radius: 1rem; background: var(--c); opacity: .26; transition: opacity var(--fast); } .tl-seg.on::before { opacity: .95; }
+.tl-seg span { position: relative; display: block; text-align: center; line-height: 7.6rem; font-size: var(--fs-small); font-weight: 700; white-space: nowrap; overflow: hidden; color: var(--text); } .tl-seg.on span { color: var(--tc); }
+.tl-thumb { position: absolute; top: -1rem; bottom: -1rem; width: 1.4rem; margin-left: -.7rem; border-radius: .7rem; background: #fff; box-shadow: 0 0 0 .4rem rgba(5, 10, 22, .55), 0 .3rem 1.4rem rgba(0, 0, 0, .6); }
+/* 标注 */
+.label.part > span { background: rgba(8, 15, 30, .84); padding: .5rem 1.3rem; border-radius: .8rem; font-size: 3rem; font-weight: 600; text-shadow: none; border-left: .7rem solid var(--c, var(--accent)); white-space: nowrap; }
+.label.big > span { background: rgba(8, 15, 30, .86); padding: .5rem 1.6rem; border-radius: 1rem; font-size: 3.6rem; font-weight: 700; text-shadow: none; color: var(--c, var(--text)); white-space: nowrap; }
+.label.num > span { background: var(--c, #fff); color: var(--tc, #101a2c); width: 6.4rem; height: 6.4rem; line-height: 6rem; border-radius: 50%; text-align: center; font-size: 3.6rem; font-weight: 700; text-shadow: none; box-shadow: 0 0 0 .35rem rgba(255, 255, 255, .9), 0 .4rem 1.4rem rgba(0, 0, 0, .5); }
+.label.lift > span { text-align: center; } .label.lift b { display: block; font-size: 3.2rem; font-weight: 700; line-height: 1.2; white-space: nowrap; } .label.lift svg { display: block; margin: 0 auto; filter: drop-shadow(0 .3rem .6rem rgba(0, 0, 0, .6)); }
+.ink .label { text-shadow: 0 0 .5rem #fff, 0 0 .3rem #fff; } .ink .label.part > span, .ink .label.big > span { background: rgba(255, 255, 255, .94); color: var(--ink); box-shadow: 0 0 0 .2rem rgba(28, 43, 64, .55); text-shadow: none; } .ink .label.lift b { color: var(--ink); }
+/* 放大镜 */
+.lens-cap { transform: translateX(-50%); background: rgba(8, 15, 30, .84); padding: .5rem 1.4rem; border-radius: .9rem; font-size: 2.8rem; line-height: 1.35; font-weight: 600; text-align: center; white-space: nowrap; z-index: 2; }
+.lens-line { left: 0; top: 0; height: .4rem; margin-top: -.2rem; background: #fff; transform-origin: 0 50%; border-radius: .2rem; z-index: 1; } .lens-dot { left: -1rem; top: -1rem; width: 2rem; height: 2rem; border-radius: 50%; box-shadow: 0 0 0 .4rem #fff, 0 0 0 .7rem rgba(5, 10, 22, .5); z-index: 1; }
+.lens-dot.sm { left: -.7rem; top: -.7rem; width: 1.4rem; height: 1.4rem; box-shadow: 0 0 0 .3rem #fff, 0 0 0 .4rem rgba(8, 15, 30, .7); } .flat-on .lens-dot.sm { box-shadow: 0 0 0 .3rem var(--ink); }
+.flat-on .lens-line { background: var(--ink); } .flat-on .lens-dot { box-shadow: 0 0 0 .4rem var(--ink); } .flat-on .lens-cap { background: rgba(255, 255, 255, .94); color: var(--ink); box-shadow: 0 0 0 .2rem rgba(28, 43, 64, .55); }
+/* 起伏曲线 */
+.curve { left: 1rem; top: 2.4rem; width: 48rem; z-index: 2; background: var(--surface); border-radius: var(--radius); padding: 1rem 1.4rem .8rem; } .curve svg { display: block; width: 100%; height: 17rem; } .curve text { font-family: var(--font); }
+/* 照片 */
+.photos { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; z-index: 3; display: grid; grid-gap: 1.6rem; animation: rise var(--mid) var(--ease); pointer-events: none; } .photos.n2 { grid-template-columns: 1fr 1fr; } .photos.n3 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; } .photos.n3 figure:first-child { grid-row: span 2; }
+.photos figure { position: relative; margin: 0; min-height: 0; min-width: 0; border-radius: var(--radius-lg); overflow: hidden; background: #0d182c; display: flex; flex-direction: column; } .photos img { flex: 1; min-height: 0; width: 100%; object-fit: cover; display: block; }
+.photos figcaption { padding: 1.2rem 2rem 1.3rem; line-height: 1.4; } .photos figcaption b { font-size: var(--fs-lead); margin-right: 1.4rem; } .photos figcaption span { font-size: var(--fs-small); color: var(--text-2); } .photos small { display: block; color: var(--text-2); font-size: 2rem; line-height: 1.3; margin-top: .3rem; }
+.land { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; z-index: 3; display: grid; grid-template-columns: 1fr 1fr; grid-gap: 1.8rem; pointer-events: none; animation: rise var(--mid) var(--ease); }
+.land > div { display: flex; flex-direction: column; min-height: 0; min-width: 0; } .land h2 { font-size: 3.4rem; line-height: 1.3; margin: 0 0 1.2rem; padding: .9rem 2rem; border-radius: 1.2rem; color: #101a2c; } .land .cut { background: #ffb58c; } .land .pile { background: #f0d27a; }
+.land figure { flex: 1; margin: 0 0 1.4rem; min-height: 0; border-radius: var(--radius-lg); overflow: hidden; background: #0d182c; display: flex; flex-direction: column; } .land figure:last-child { margin: 0; } .land img { flex: 1; min-height: 0; width: 100%; object-fit: cover; display: block; } .land figcaption { padding: .9rem 2rem 1rem; line-height: 1.35; font-size: var(--fs-small); color: var(--text-2); } .land figcaption b { font-size: var(--fs-lead); color: var(--text); margin-right: 1.2rem; } .land small { float: right; font-size: 2rem; line-height: 4.4rem; }
+/* 岩石标本 */
+.shelf { left: 1rem; right: 3rem; z-index: 4; pointer-events: auto; display: grid; grid-gap: 1.4rem; } .shelf.three { top: 2.6rem; height: 34rem; grid-template-columns: 1fr 1fr 1fr; right: 3rem; }
+.spec { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; border-radius: var(--radius-lg); background: rgba(13, 24, 44, .80); padding: 1rem; transition: background var(--fast), box-shadow var(--fast), transform var(--fast) var(--ease), opacity var(--mid); min-width: 0; min-height: 0; }
+.spec:active { transform: scale(.97); } .spec.on { background: var(--surface-2); box-shadow: inset 0 0 0 .5rem var(--c); } .spec img { flex: 1; min-height: 0; max-width: 92%; object-fit: contain; filter: drop-shadow(0 1rem 1.6rem rgba(0, 0, 0, .6)); pointer-events: none; } .spec b { font-size: 3.2rem; line-height: 1.5; } .spec span { font-size: 2.8rem; line-height: 1.3; color: var(--c); font-weight: 700; }
+.shelf.many { bottom: 2.4rem; height: 34rem; grid-template-columns: repeat(6, 1fr); grid-template-rows: 1fr 1fr; grid-gap: 1rem; } .shelf.many .spec { padding: .6rem; } .shelf.many .spec b { font-size: 2.8rem; line-height: 1.35; }
+.hero { left: 1rem; right: 3rem; top: 3rem; bottom: 38.4rem; z-index: 3; display: grid; grid-template-columns: 1fr 1fr; grid-gap: 2rem; align-items: center; pointer-events: none; } .hero img { width: 100%; height: 100%; max-height: 52rem; object-fit: contain; filter: drop-shadow(0 2rem 3rem rgba(0, 0, 0, .65)); min-height: 0; } .hero .info { background: rgba(13, 24, 44, .86); border-radius: var(--radius-lg); padding: 2.2rem 2.6rem; border-left: .9rem solid var(--c); } .hero h2 { font-size: 5rem; line-height: 1.2; margin: 0; } .hero em { font-style: normal; display: inline-block; background: var(--c); color: #101a2c; border-radius: .9rem; padding: .2rem 1.6rem; font-size: 3rem; font-weight: 700; margin: 1rem 0 1.2rem; } .hero p { font-size: 3rem; line-height: 1.5; margin: 0; } .hero p + p { margin-top: .8rem; color: var(--text-2); } .hero small { display: block; font-size: 2rem; color: var(--text-2); margin-top: 1.2rem; }
+/* 图纸上的方框箭头图 */
+.paper { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; z-index: 3; background: var(--paper); border-radius: var(--radius-lg); overflow: hidden; pointer-events: auto; touch-action: none; animation: rise var(--mid) var(--ease); } .paper svg { display: block; width: 100%; height: 100%; } .paper text { font-family: var(--font); } .has-tl .paper { bottom: 17rem; }
+.paper.half { bottom: auto; height: 45.5rem; } .edge { cursor: pointer; } .paper .fade { opacity: .16; } .paper g { transition: opacity .25s; }
+.stage-note.low { top: auto; bottom: 2rem; }
+.ctrl .grid.c2 .btn, .ctrl .grid.c3 .btn { padding: 0 .6rem; } .ctrl .btn .swatch { margin-right: .8rem; width: 1.9rem; height: 1.9rem; }
+.btn.tint.on { background: var(--c); color: #101a2c; } .btn.tint.on .swatch { background: rgba(16, 26, 44, .5); }
+.steps { display: grid; grid-gap: 1rem; } .steps > div { background: var(--surface); border-radius: var(--radius); padding: 1.1rem 1.8rem; font-size: var(--fs-body); line-height: 1.4; color: var(--text-2); border-left: .8rem solid var(--surface-3); transition: background var(--mid), color var(--mid), border-color var(--mid); } .steps > div.on { color: var(--text); background: var(--surface-2); border-color: var(--c, var(--accent)); } .steps b { color: inherit; }
+@media (prefers-reduced-motion: reduce) { .photos, .land, .paper { animation: none; } }
+.curve { width: 42rem; } .curve svg { height: 13rem; } .flat-on .curve { top: auto; bottom: 4rem; width: 48rem; }
+.ink .label.lift b { display: table; margin: 0 auto; background: rgba(255, 255, 255, .92); padding: 0 1rem; border-radius: .7rem; }
+/* 地貌照片：点一张放大 */
+.land figure { pointer-events: auto; cursor: pointer; } .land figure:active { transform: scale(.985); } .land.zoom > div { display: none; } .land.zoom > div.has { display: flex; grid-column: span 2; } .land.zoom figure { display: none; } .land.zoom figure.big { display: flex; margin: 0; } .land.zoom h2 { display: none; }
+.land svg { flex: 1; min-height: 0; width: 100%; background: var(--paper); display: block; } .land text { font-family: var(--font); }
+.shelf.many { display: flex; grid-template-columns: none; grid-template-rows: none; height: 25rem; bottom: 2.4rem; } .shelf.many .group { display: flex; flex-direction: column; min-width: 0; border-radius: var(--radius); background: rgba(13, 24, 44, .86); padding: .8rem; } .shelf.many .group + .group { margin-left: 1.2rem; } .shelf.many .group > b { color: var(--c); font-size: 2.8rem; line-height: 1.4; text-align: center; } .shelf.many .row { flex: 1; min-height: 0; display: flex; } .shelf.many .spec { flex: 1 1 0; background: none; padding: .4rem; } .shelf.many .spec.on { background: var(--surface-2); }
+.duo { left: 1rem; right: 3rem; top: 3rem; z-index: 3; pointer-events: none; display: grid; grid-template-columns: 1fr 1fr; grid-gap: 2rem; }
+.fossil { left: 98rem; top: 4.6rem; width: 34rem; height: 34rem; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 .8rem #fff; z-index: 3; } .fossil img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pic { z-index: 3; width: 38rem; height: 30rem; pointer-events: none; } .pic img { width: 100%; height: 24rem; object-fit: contain; filter: drop-shadow(0 1.4rem 2rem rgba(0, 0, 0, .7)); display: block; } .pic b { display: block; text-align: center; font-size: 3.2rem; line-height: 1.5; } .flat-on .pic b { color: var(--ink); }
+.flat-on .spec { background: #16233c; } .flat-on .spec.on { background: #26385a; } .flat-on .shelf.many .spec { background: none; } .flat-on .shelf.many .spec.on { background: #26385a; }
+.trips { display: grid; grid-gap: 1rem; } .trips .btn { justify-content: flex-start; padding: 0 1.8rem; white-space: nowrap; }
+.btn .arr { margin-right: .8rem; font-weight: 700; } .chart .nd { cursor: grab; } .chart [data-e] { cursor: pointer; } .chart.still .nd { cursor: default; }
+.paper.half { height: 43.5rem; }
+.nums.grid .btn { padding: 0; font-size: 3.6rem; } .nd.fade2 { opacity: .30; }
+.nums.grid { grid-template-columns: repeat(4, 1fr); }
+.grid.four { grid-template-columns: repeat(4, 1fr); } .grid.four .btn { padding: 0; }

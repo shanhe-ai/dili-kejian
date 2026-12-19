@@ -1,0 +1,16 @@
+{
+  "title": "地质构造与河流阶地 · 高中地理可视化课件",
+  "name": "地质构造与河流阶地",
+  "output": "12-地质构造与河流阶地.html",
+  "book": "高中选择性必修1",
+  "credit": "模型为示意图，未按真实比例",
+  "omit": ["earth_night.jpg", "earth_day_january.jpg", "earth_day_july.jpg", "milkyway.jpg"],
+  "scenes": [
+    { "name": "岩层的新老关系", "chapter": "第二章 地表形态的塑造", "section": "第二节 构造地貌的形成", "file": "scenes/s1-layers.js" },
+    { "name": "褶皱 背斜和向斜", "title": "褶皱：背斜和向斜", "chapter": "第二章 地表形态的塑造", "section": "第二节 构造地貌的形成", "file": "scenes/s2-fold.js" },
+    { "name": "断层 地垒和地堑", "title": "断层：地垒和地堑", "chapter": "第二章 地表形态的塑造", "section": "第二节 构造地貌的形成", "file": "scenes/s3-fault.js" },
+    { "name": "判断地质事件的先后", "chapter": "第二章 地表形态的塑造", "section": "第二节 构造地貌的形成", "file": "scenes/s4-order.js" },
+    { "name": "河流阶地的形成", "chapter": "第二章 地表形态的塑造", "section": "第三节 河流地貌的发育", "file": "scenes/s5-terrace.js" },
+    { "name": "读阶地剖面图", "chapter": "第二章 地表形态的塑造", "section": "第三节 河流地貌的发育", "file": "scenes/s6-read.js" }
+  ]
+}

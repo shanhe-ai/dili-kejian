@@ -1,0 +1,72 @@
+.no-view .bar .seg { display: none; }
+/* 演示区铺满图表时，讲解栏的渐暗背景不盖到图上 */
+.no-view .brief::before { right: 0; }
+.stage-note.boxed { background: rgba(11, 21, 41, .86); border-radius: 1rem; padding: .8rem 1.6rem; right: 3rem; }
+.stage-note.left { right: auto; left: 1rem; text-align: left; }
+.stage-note.narrow { max-width: 58rem; }
+
+/* 地球旁边的小气候图 */
+.side { right: 3rem; bottom: 3rem; width: 62rem; background: var(--surface); border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 1rem 4rem rgba(0, 0, 0, .45); pointer-events: auto; }
+.side .chart { height: 44rem; border-radius: 0; transition: opacity var(--mid); }
+.side-head { display: flex; align-items: center; padding: 1.4rem 2.2rem; min-height: 10rem; }
+.side-head i { flex: none; width: 4.4rem; height: 4.4rem; border-radius: 1rem; margin-right: 1.8rem; }
+.side-head b { display: block; font-size: 3.4rem; line-height: 1.25; } .side-head span { display: block; color: var(--text-2); font-size: 2.8rem; line-height: 1.3; }
+.side.off .chart { opacity: .25; }
+.side-head { flex-wrap: wrap; } .side-head > div { flex: 1; min-width: 0; } .side .tip { flex: 0 0 100%; margin: .8rem 0 0; color: var(--accent); font-size: 2.8rem; line-height: 1.3; } .side .tip:empty, .side .low { display: none; }
+/* 平面图：面板横排，放在地图下面 */
+.map-flat .side.can-low { width: 86rem; height: 29rem; display: flex; } .map-flat .can-low .chart { display: none; } .map-flat .can-low .low { display: block; flex: none; width: 56rem; height: 29rem; }
+.map-flat .can-low .side-head { flex: 1; min-width: 0; align-content: center; padding: 1rem 1.4rem; } .map-flat .can-low .side-head i { width: 2.6rem; height: 2.6rem; border-radius: .5rem; margin-right: 1rem; align-self: flex-start; margin-top: .9rem; }
+.map-flat .stage-note.narrow { max-width: 38rem; }
+
+/* 四个温度带的进度条 */
+.zones { display: grid; grid-template-columns: repeat(4, 1fr); grid-gap: .6rem; }
+.zones div { background: var(--surface); color: var(--text-2); border-radius: 1rem; text-align: center; font-size: 3rem; font-weight: 700; line-height: 6rem; transition: background .3s, color .3s; }
+.zones div.on { background: var(--c); color: #10202c; }
+.profile { background: var(--surface); border-radius: var(--radius); padding: 1.2rem 1.6rem .8rem; }
+.profile svg { display: block; width: 100%; height: 16rem; } .profile .k { font-size: var(--fs-small); color: var(--text-2); line-height: 1.3; }
+.legend { display: grid; grid-template-columns: 1fr 1fr; grid-gap: .8rem; }
+.legend .btn { min-height: 6.4rem; padding: 0 1rem; justify-content: flex-start; font-size: 2.8rem; letter-spacing: -.02em; }
+.legend .btn .swatch { border-radius: .5rem; width: 2.6rem; height: 2.6rem; margin-right: .9rem; }
+.scale { right: 3rem; top: 3rem; width: 52rem; background: rgba(11, 21, 41, .86); border-radius: 1rem; padding: 1.2rem 2rem 1rem; font-size: 2.8rem; line-height: 1.3; }
+.scale i { display: block; height: 2rem; border-radius: 1rem; margin: .8rem 0 .4rem; } .scale div { display: flex; justify-content: space-between; color: var(--text-2); }
+.big-tag { left: 1rem; top: 3rem; background: var(--surface); border-radius: var(--radius); padding: .6rem 2.4rem; font-size: 6rem; line-height: 1.3; font-weight: 700; }
+.turn-tag { left: 1rem; top: 12.6rem; background: var(--accent); color: #231a02; border-radius: var(--radius); padding: .8rem 2rem; font-size: 3.4rem; line-height: 1.3; font-weight: 700; }
+
+.steps2 { display: grid; grid-gap: 1rem; }
+.steps2 > div { background: var(--surface); border-radius: var(--radius); padding: 1.2rem 2.2rem; }
+.read:last-child { background: var(--c); color: var(--tc); } .read:last-child .k { color: inherit; } .read.now { box-shadow: inset 0 0 0 .4rem var(--accent); }
+.read { display: block; width: 100%; border: 0; text-align: left; font-family: var(--font); color: var(--text); cursor: pointer; transition: background .3s, color .3s; touch-action: manipulation; background: var(--surface); border-radius: var(--radius); padding: 1.2rem 2.2rem; }
+.steps2 .k { font-size: var(--fs-small); color: var(--text-2); line-height: 1.3; } .steps2 .v { font-size: 3.4rem; font-weight: 700; line-height: 1.4; }
+.result { background: var(--c, var(--surface)); color: var(--tc, var(--text)); border-radius: var(--radius); padding: 1.4rem 2.2rem; font-size: 4rem; font-weight: 700; line-height: 1.35; transition: background .3s; }
+.result small { display: block; font-size: 2.8rem; font-weight: 500; line-height: 1.4; }
+
+.four { left: 1rem; right: 3rem; top: 2rem; bottom: 2rem; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; grid-gap: 1.2rem; transition: bottom var(--mid); pointer-events: auto; }
+.four > div { position: relative; background: var(--paper); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column; min-height: 0; transition: filter .3s; }
+.four > .dim { filter: brightness(.38); } .four .chart { flex: 1; border-radius: 0; } .four h3 { position: absolute; z-index: 1; left: 0; right: 0; top: 2rem; text-align: center; color: var(--ink); font-size: 3.6rem; line-height: 1.3; font-weight: 700; } .four p { color: var(--ink); font-size: 2.8rem; line-height: 1.3; padding: 0 2rem 1.2rem; text-align: center; } .four p b { font-size: 3.2rem; display: block; }
+
+.cloud { background: var(--paper); border-radius: var(--radius-lg); overflow: hidden; position: relative; min-height: 0; }
+.cloud canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+
+/* 一句一句归到两个框里 */
+.gather { left: 1rem; right: 3rem; top: 2rem; bottom: 2rem; display: grid; grid-template-rows: auto 1fr; grid-gap: 1.6rem; pointer-events: auto; }
+.pool { display: grid; grid-template-columns: repeat(3, 1fr); grid-gap: 1rem; }
+.hole { height: 7rem; border-radius: 1.2rem; box-shadow: inset 0 0 0 .2rem rgba(255, 255, 255, .16); }
+.card { position: relative; display: block; width: 100%; height: 6.6rem; border: 0; border-radius: 1.2rem; background: var(--surface-2); color: var(--text); font: 600 3rem/1.2 var(--font); padding: 0 1rem; cursor: pointer; white-space: nowrap; overflow: hidden; transition: transform .7s var(--ease), background .3s; touch-action: manipulation; }
+.hole .card { height: 7rem; } .card.on { z-index: 3; }
+.bins { display: grid; grid-template-columns: 1fr 1fr; grid-gap: 1.6rem; min-height: 0; }
+.bin { border-radius: var(--radius-lg); border: .4rem solid var(--c); background: rgba(11, 21, 41, .7); padding: .6rem 1.4rem 1rem; text-align: center; min-width: 0; }
+.bin > b { display: block; font-size: 4rem; line-height: 6rem; color: var(--c); } .got { display: grid; grid-gap: .8rem; }
+.bin .card.on { background: var(--c); color: #10202c; }
+
+/* 剖面示意画面 */
+.scene-box { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; border-radius: var(--radius-lg); overflow: hidden; background: #0d1c36; pointer-events: auto; }
+.scene-box svg, .scene-box canvas { display: block; width: 100%; height: 100%; } .scene-box text { font-family: var(--font); }
+.scene-box.half-l { right: 67rem; } .chart-fill.half-r { left: auto; width: 62rem; }
+
+.chart.co2 path[stroke="#d8362f"] { stroke: #6f7d1f; } .chart.co2 text[fill="#d8362f"] { fill: #6f7d1f; }
+.bubbles { left: 2rem; right: 4rem; top: 14rem; bottom: 14rem; display: grid; grid-template-rows: 1fr 1fr; grid-gap: 4rem; }
+.bubble { background: rgba(20, 33, 58, .94); border-radius: 3.2rem; display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: 0 1rem 4rem rgba(0, 0, 0, .45); position: relative; }
+.bubble.w { margin-right: 24rem; } .bubble.c { margin-left: 24rem; }
+.bubble::after { content: ""; position: absolute; bottom: -3.4rem; border: 2rem solid transparent; border-top-color: rgba(20, 33, 58, .94); border-bottom-width: 1.5rem; } .bubble.w::after { left: 8rem; } .bubble.c::after { right: 8rem; }
+.bubble p { font-size: 6.4rem; font-weight: 700; line-height: 1.3; } .bubble .ans { opacity: 0; transform: translateY(1.6rem); transition: opacity .5s, transform .5s var(--ease); margin-top: 1.4rem; display: flex; align-items: center; font-size: 3.4rem; color: var(--text-2); }
+.bubble .ans b { background: var(--ok); color: #04210f; border-radius: 1.2rem; padding: .4rem 2rem; margin-right: 1.8rem; font-size: 4rem; } .bubble.show .ans { opacity: 1; transform: none; }

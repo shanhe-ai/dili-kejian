@@ -1,0 +1,16 @@
+{
+  "title": "天气系统 · 高中地理可视化课件",
+  "name": "天气系统",
+  "output": "15-天气系统.html",
+  "book": "高中选择性必修1",
+  "credit": "模型和等压线图为示意图，未按真实比例",
+  "omit": ["earth_night.jpg", "earth_day_january.jpg", "earth_day_july.jpg", "milkyway.jpg"],
+  "scenes": [
+    { "name": "锋面是什么", "chapter": "第三章 大气的运动", "section": "第一节 常见天气系统", "file": "scenes/s1-front.js" },
+    { "name": "冷锋过境", "chapter": "第三章 大气的运动", "section": "第一节 常见天气系统", "file": "scenes/s2-cold.js" },
+    { "name": "暖锋过境", "chapter": "第三章 大气的运动", "section": "第一节 常见天气系统", "file": "scenes/s3-warm.js" },
+    { "name": "准静止锋", "chapter": "第三章 大气的运动", "section": "第一节 常见天气系统", "file": "scenes/s4-still.js" },
+    { "name": "气旋和反气旋", "chapter": "第三章 大气的运动", "section": "第一节 常见天气系统", "file": "scenes/s5-vortex.js" },
+    { "name": "读天气图", "chapter": "第三章 大气的运动", "section": "第一节 常见天气系统", "file": "scenes/s6-chart.js" }
+  ]
+}

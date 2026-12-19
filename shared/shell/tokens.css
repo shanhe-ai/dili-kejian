@@ -1,0 +1,61 @@
+/* 全套课件共用的设计变量。1rem = 1080p 下的 10px，随屏幕等比放大，4K 下自动是两倍。 */
+:root {
+  /* 夜空：立体场景的底色 */
+  --sky-0: #050a16;
+  --sky-1: #0b1529;
+  --surface: #14213a;
+  --surface-2: #1e2f50;
+  --surface-3: #2a3f68;
+  --line: rgba(158, 188, 232, .22);
+  --text: #f3f7fd;
+  --text-2: #b9c8df;
+
+  /* 图纸：课本平面示意图的底色 */
+  --paper: #f5f8fb;
+  --ink: #1c2b40;
+  --ink-2: #56677f;
+  --sea: #d8ebf6;
+
+  /* 主操作：阳光色，一屏只给一个主按钮 */
+  --accent: #ffc846;
+  --accent-press: #f0b020;
+  --on-accent: #231a02;
+
+  /* 地理含义固定的颜色，全部课件保持一致 */
+  --lat: #ff9c5a;        /* 纬线、南北 */
+  --lon: #5ccbff;        /* 经线、东西 */
+  --equator: #ff5f57;    /* 赤道 */
+  --zone-hot: #f0654e;   /* 热带 */
+  --zone-mild: #62b96a;  /* 温带 */
+  --zone-cold: #69aef2;  /* 寒带 */
+
+  --ok: #4fd18b;
+  --bad: #ff7a70;
+  --team-a: #ff7a70;
+  --team-b: #56a8ff;
+
+  /* 字号：正文不小于 28px（1080p） */
+  --fs-body: 3rem;
+  --fs-small: 2.8rem;
+  --fs-lead: 3.4rem;
+  --fs-title: 5.2rem;
+  --fs-figure: 7.6rem;
+  --lh: 1.5;
+
+  /* 触控与间距 */
+  --tap: 7.6rem;
+  --tap-lg: 8.8rem;
+  --gap: 1.6rem;
+  --radius: 1.4rem;
+  --radius-lg: 2.2rem;
+
+  /* 版面：左讲右演 */
+  --brief-w: 56rem;
+  --bar-h: 10.8rem;
+  --edge: 4rem;
+
+  --ease: cubic-bezier(.2, .75, .25, 1);
+  --fast: .16s;
+  --mid: .38s;
+  --font: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+}

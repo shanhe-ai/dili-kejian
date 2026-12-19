@@ -1,0 +1,15 @@
+{
+  "title": "岩石圈物质循环 · 高中地理可视化课件",
+  "name": "岩石圈物质循环",
+  "output": "19-岩石圈物质循环.html",
+  "book": "高中选择性必修1",
+  "credit": "岩石标本照片：GeoDIL（CC0）、USGS（公有领域）；地貌照片：NASA、USGS、美国国家公园管理局等；模型为示意图，未按真实比例",
+  "omit": ["earth_night.jpg", "earth_day_january.jpg", "earth_day_july.jpg", "milkyway.jpg"],
+  "scenes": [
+    { "name": "内力和外力", "chapter": "第二章 地表形态的塑造", "section": "第一节 塑造地表形态的力量", "file": "scenes/s1-forces.js" },
+    { "name": "外力作用的环节", "chapter": "第二章 地表形态的塑造", "section": "第一节 塑造地表形态的力量", "file": "scenes/s2-outer.js" },
+    { "name": "三大类岩石", "chapter": "第二章 地表形态的塑造", "section": "第一节 塑造地表形态的力量", "file": "scenes/s3-rocks.js" },
+    { "name": "岩石圈的物质循环", "chapter": "第二章 地表形态的塑造", "section": "第一节 塑造地表形态的力量", "file": "scenes/s4-cycle.js" },
+    { "name": "读岩石圈物质循环图", "chapter": "第二章 地表形态的塑造", "section": "第一节 塑造地表形态的力量", "file": "scenes/s5-read.js" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "自然灾害 · 初中地理可视化课件",
+  "name": "自然灾害",
+  "output": "09-自然灾害.html",
+  "book": "八年级上册",
+  "credit": "台风路径：NOAA IBTrACS（日本气象厅最佳路径）　气温：ERA5，含经改动的哥白尼气候变化服务资料（2026）　云图、影像：NASA、USGS　高程：USGS",
+  "omit": ["earth_night.jpg"],
+  "scenes": [
+    { "name": "台风", "chapter": "第五章 建设美丽中国", "section": "第一节 自然灾害与防灾减灾", "omit": ["earth_day_january.jpg"], "file": "scenes/s1-typhoon.js" },
+    { "name": "寒潮", "chapter": "第五章 建设美丽中国", "section": "第一节 自然灾害与防灾减灾", "file": "scenes/s2-cold.js" },
+    { "name": "地震和预警", "chapter": "第五章 建设美丽中国", "section": "第一节 自然灾害与防灾减灾", "file": "scenes/s3-quake.js" },
+    { "name": "滑坡泥石流与逃生路线", "title": "滑坡、泥石流与逃生路线", "chapter": "第五章 建设美丽中国", "section": "第一节 自然灾害与防灾减灾", "file": "scenes/s4-debris.js" },
+    { "name": "应急准备", "chapter": "第五章 建设美丽中国", "section": "第一节 自然灾害与防灾减灾", "file": "scenes/s5-kit.js" }
+  ]
+}

@@ -1,0 +1,64 @@
+.stage-note { right: 2.4rem; bottom: 1.6rem; padding: .6rem 1.6rem; border-radius: 1rem; background: rgba(5, 10, 22, .62); }
+.rays { left: 0; top: 0; width: 1800px; height: 1800px; transition: opacity 1.2s; } .rays svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.label.name > span { font-size: 4.4rem; font-weight: 700; }
+.label.deg > span { font-size: 2.8rem; font-weight: 600; color: #ffe2a3; }
+.label.num > span { background: var(--c, var(--surface)); color: var(--tc, var(--text)); padding: .6rem 1.8rem; border-radius: 1.2rem; font-size: 4.4rem; font-weight: 700; text-shadow: none; }
+.label.st.dot > span { background: rgba(8, 15, 30, .78); padding: .3rem 1.2rem; border-radius: .8rem; font-size: 3rem; font-weight: 700; text-shadow: none; transform: translate(2.2rem, -50%); }
+.label.st.dot.left > span { transform: translate(calc(-100% - 2.2rem), -50%); }
+.label.st.dot.on > span { background: var(--c); color: #16202e; }
+/* 图例 */
+.keys { background: var(--surface); border-radius: var(--radius); padding: 1.4rem 2rem; display: grid; grid-template-columns: auto auto; grid-gap: 1rem 2.4rem; font-size: var(--fs-small); line-height: 1.3; }
+.keys > div { display: flex; align-items: center; } .keys i { flex: none; width: 3.2rem; height: 2.4rem; border-radius: .5rem; background: var(--c); margin-right: 1.2rem; }
+/* 剖面 */
+.profile { left: 1rem; right: 3rem; bottom: 2.4rem; height: 37rem; background: rgba(13, 24, 44, .96); border-radius: var(--radius-lg); pointer-events: auto; touch-action: none; overflow: hidden; transition: bottom var(--mid); }
+ .profile svg { display: block; width: 100%; height: 100%; } .profile text { font-family: var(--font); font-variant-numeric: tabular-nums; }
+/* 南北极对照 */
+.versus { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 9rem repeat(3, minmax(0, 1fr)); grid-gap: 1.4rem 1.6rem; transition: bottom var(--mid); }
+.versus h2 { border-radius: var(--radius); display: flex; align-items: center; justify-content: center; font-size: 4.2rem; font-weight: 700; color: #10202c; }
+.versus > div { position: relative; background: var(--surface); border-radius: var(--radius-lg); overflow: hidden; transition: opacity .5s; }
+.versus .k { position: absolute; left: 2.4rem; top: 1.4rem; font-size: var(--fs-small); color: var(--text-2); } .versus .v { position: absolute; left: 2.4rem; top: 5.6rem; font-size: 5.6rem; line-height: 1.2; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; } .versus .v small { font-size: 3rem; font-weight: 600; margin-left: .6rem; }
+.versus .s { position: absolute; left: 2.4rem; bottom: 1.6rem; font-size: var(--fs-small); line-height: 1.3; }
+.versus svg, .versus canvas { position: absolute; right: 0; top: 0; height: 100%; } .versus canvas { left: 0; width: 100%; }
+.versus .off > * { opacity: 0; } .versus > div > * { transition: opacity .6s; }
+/* 年历 */
+.year { left: 1rem; right: 3rem; bottom: 2.4rem; background: rgba(13, 24, 44, .96); border-radius: var(--radius-lg); overflow: hidden; pointer-events: auto; touch-action: none; transition: bottom var(--mid); }
+ .year svg { display: block; width: 100%; height: 100%; } .year text { font-family: var(--font); }
+.rowtab { background: var(--surface); border-radius: var(--radius); padding: .4rem 2rem; }
+.rowtab > div { display: flex; align-items: center; min-height: 6.4rem; } .rowtab > div + div { border-top: .1rem solid var(--line); }
+.rowtab i { width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--c); margin-right: 1.4rem; } .rowtab b { flex: 1; font-size: 3.2rem; white-space: nowrap; }
+.rowtab em { font-style: normal; font-weight: 700; min-width: 15rem; text-align: center; padding: .4rem 0; border-radius: 1rem; transition: background .3s, color .3s; } .rowtab .day { background: #ffd978; color: #2a1e00; } .rowtab .night { background: #0a1226; color: #b5c9f2; } .rowtab .both { color: var(--text-2); font-weight: 500; }
+.card { background: var(--surface); border-radius: var(--radius); padding: 1.8rem 2.4rem; border-left: .9rem solid var(--c, var(--accent)); }
+.card .t { font-size: 4rem; font-weight: 700; line-height: 1.3; } .card .p { font-size: 3.4rem; font-weight: 700; line-height: 1.5; } .card .p span { color: var(--lat); } .card .p span + span { color: var(--lon); margin-left: 2rem; } .card .n { font-size: var(--fs-body); line-height: 1.45; color: var(--text-2); }
+.task { background: var(--surface); border-radius: var(--radius); padding: 1.6rem 2.2rem; } .task .k { color: var(--text-2); font-size: var(--fs-small); } .task .q { font-size: 3.8rem; font-weight: 700; line-height: 1.4; } .task .q .la { color: var(--lat); } .task .q .lo { color: var(--lon); }
+/* 海冰曲线 */
+.curve { right: 3rem; bottom: 2.4rem; left: 1rem; height: 35rem; background: rgba(13, 24, 44, .96); border-radius: var(--radius-lg); pointer-events: auto; touch-action: none; overflow: hidden; transition: bottom var(--mid); }
+ .curve svg { display: block; width: 100%; height: 100%; } .curve text { font-family: var(--font); font-variant-numeric: tabular-nums; }
+.big-year { right: 3rem; top: 2.4rem; font-size: 8.4rem; line-height: 1.1; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; text-shadow: 0 0 2rem #02060f; } .big-year small { display: block; font-size: 3rem; font-weight: 600; color: var(--text-2); }
+/* 冰山 */
+.scene-box { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; border-radius: var(--radius-lg); overflow: hidden; background: #0b1c34; transition: bottom var(--mid); } .scene-box canvas { display: block; width: 100%; height: 100%; }
+.photo { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; display: flex; align-items: center; justify-content: center; transition: bottom var(--mid); }
+.photo > div { position: relative; height: 100%; max-width: 100%; overflow: hidden; border-radius: var(--radius-lg); } .photo img { display: block; height: 100%; } .photo img + img { position: absolute; left: 0; top: 0; opacity: 0; transition: opacity .9s; } .photo img.on { opacity: 1; }
+.photo svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; } .photo text { font-family: var(--font); }
+.photo .day { position: absolute; left: 2.4rem; top: 2rem; background: rgba(8, 15, 30, .84); border-radius: 1.2rem; padding: .6rem 2rem; font-size: 4rem; font-weight: 700; }
+.deals { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; display: grid; grid-template-rows: 1fr 1fr; grid-gap: 2rem; transition: bottom var(--mid); }
+.deals > div { background: rgba(20, 33, 58, .94); border-radius: var(--radius-lg); padding: 3rem 3.6rem; border-top: 1rem solid var(--c); display: flex; flex-direction: column; justify-content: center; } .deals .w { color: var(--c); font-size: 3.4rem; font-weight: 700; } .deals .t { font-size: 4.4rem; font-weight: 700; line-height: 1.35; margin: .6rem 0 1.4rem; text-wrap: balance; } .deals p { font-size: 3.2rem; line-height: 1.5; color: var(--text-2); } .deals p b { color: var(--text); }
+/* 演示区铺满图表时，讲解栏的渐暗背景不盖到图上 */
+.panel-on .brief::before { right: 0; }
+.panel-on .stage-note { bottom: auto; top: 2rem; }
+.phases { position: absolute; left: 2rem; right: 2rem; top: 2rem; display: grid; grid-template-columns: 1.1fr .8fr .6fr 1.3fr; grid-gap: 1.2rem; } .phases div { background: rgba(8, 20, 40, .72); color: #c9d6ea; border-radius: 1.2rem; padding: .7rem 0; font-size: 3rem; font-weight: 600; text-align: center; white-space: nowrap; transition: background .3s, color .3s; } .phases div.on { background: #ff9c5a; color: #2c1000; }
+.big-year.low { top: auto; bottom: 2.4rem; transition: bottom var(--mid); }
+.label.st.dot.low > span { transform: translate(-30%, 2rem); }
+.label.onice > span { color: #0d3f6e; text-shadow: 0 0 .6rem #fff, 0 0 1.2rem #fff; }
+.big-year:not(.low) { background: rgba(8, 15, 30, .78); border-radius: var(--radius); padding: 1rem 2rem; top: 1.6rem; right: 1.6rem; font-size: 7rem; }
+.task .n { font-size: var(--fs-body); line-height: 1.45; color: var(--text-2); margin-top: .4rem; }
+.grab { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: auto; touch-action: none; cursor: grab; } .grab::before { content: ""; position: absolute; left: -4.6rem; top: -4.6rem; width: 9.2rem; height: 9.2rem; border-radius: 50%; background: rgba(255, 255, 255, .16); border: .3rem solid rgba(255, 255, 255, .6); }
+.grab i { position: absolute; left: -2.2rem; top: -2.2rem; width: 4.4rem; height: 4.4rem; border-radius: 50%; background: var(--c); border: .4rem solid #fff; } .grab b { position: absolute; left: -2.2rem; top: -2.2rem; width: 4.4rem; line-height: 4.4rem; text-align: center; font-size: 3rem; font-weight: 700; color: #16202e; }
+.grab.on { cursor: grabbing; } .grab.on::before { background: rgba(255, 200, 70, .34); border-color: #ffc846; }
+.harm { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; grid-gap: 2rem; }
+.harm-card { pointer-events: auto; font-family: inherit; text-align: left; color: var(--text); background: rgba(20, 33, 58, .94); border: 0; border-top: 1rem solid #ff9c5a; border-radius: var(--radius-lg); padding: 5.4rem 3.4rem 2.6rem; display: flex; flex-direction: column; justify-content: flex-start; cursor: pointer; }
+.harm-card .t { font-size: 5rem; font-weight: 700; line-height: 1.3; } .harm-card .a { font-size: 3.6rem; line-height: 1.5; margin-top: 1.2rem; color: var(--text-2); } .harm-card .b { font-size: 3.6rem; line-height: 1.5; font-weight: 600; margin-top: 2rem; padding: 1.2rem 1.8rem; border-radius: var(--radius); background: rgba(80, 208, 138, .2); color: #b6f3d0; opacity: 0; transition: opacity .4s; }
+.harm-card.on { border-top-color: var(--ok); } .harm-card.on .b { opacity: 1; }
+.pair { display: flex; align-items: center; } .pair > b { flex: none; width: 4.8rem; font-size: 3.2rem; } .pair > :last-child { flex: 1; }
+.label.plate > span { background: rgba(8, 15, 30, .86); border-radius: .8rem; padding: .2rem .9rem; }
+.label.plate { z-index: 2; }
+.days { display: flex; } .days > * { flex: 1 1 0; min-width: 0; margin: 0; white-space: nowrap; } .days > :first-child { margin-right: 1.6rem; } .days .v { font-size: 4.6rem; }

@@ -1,0 +1,73 @@
+.no-view .bar .seg { display: none; }
+/* 地形和插画场景不用地球 */
+.no-globe .layer-canvas:not(.terrain-layer) { visibility: hidden; }
+#app { background: radial-gradient(ellipse at 66% 46%, #1b3155 0%, #0d1a33 42%, #050a16 78%); }
+.terrain-layer { background: radial-gradient(ellipse at 66% 46%, #1b3155 0%, #0d1a33 42%, #050a16 78%); }
+.stage-note.boxed { background: rgba(11, 21, 41, .86); border-radius: 1rem; padding: .8rem 1.6rem; right: 3rem; }
+.big-tag { left: 1rem; top: 3rem; background: var(--surface); border-radius: var(--radius); padding: .6rem 2.4rem; font-size: 6rem; line-height: 1.3; font-weight: 700; font-variant-numeric: tabular-nums; }
+.big-tag small { font-size: 3.6rem; font-weight: 600; color: var(--text-2); margin-left: 1.4rem; }
+.scale { right: 3rem; top: 3rem; width: 48rem; background: rgba(11, 21, 41, .86); border-radius: 1rem; padding: 1.2rem 2rem 1rem; font-size: 2.8rem; line-height: 1.3; }
+.scale i { display: block; height: 2rem; border-radius: 1rem; margin: .8rem 0 .4rem; } .scale div { display: flex; justify-content: space-between; color: var(--text-2); }
+
+.label.isle { font-size: 2.8rem; font-weight: 500; color: #eaf3d8; } .label.sea.small { letter-spacing: .1em; font-size: 2.8rem; }
+.label.line-name { color: #ffc9a0; } .label.line-name > span { transform: translate(-50%, -125%); }
+.label.ring svg { width: 13rem; height: 13rem; animation: ringin .7s var(--ease) both; } @keyframes ringin { from { transform: scale(2.4); opacity: 0; } }
+.label.tag.high > span { transform: translate(-50%, calc(-100% - 8rem)); }
+.label.tag.zero > span { font-size: 2.8rem; padding: .3rem 1.2rem; }
+.label.temp > span { transform: translate(1.8rem, -50%); font-weight: 600; font-size: 2.8rem; background: rgba(8, 16, 32, .78); border-radius: 1rem; padding: .3rem 1.2rem; text-shadow: none; transition: background .4s, color .4s; }
+.label.temp::before { content: ""; position: absolute; width: 1.8rem; height: 1.8rem; margin: -.9rem; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 .3rem #fff; }
+.label.temp em { font-style: normal; font-weight: 700; margin-left: 1rem; font-variant-numeric: tabular-nums; color: var(--c); }
+.label.temp.hit > span { background: var(--c); color: #0c1a2c; } .label.temp.hit em { color: #0c1a2c; }
+
+/* 各月台风数 */
+.months { left: 1rem; right: 3rem; bottom: 3rem; background: rgba(20, 33, 58, .94); border-radius: var(--radius-lg); padding: 1.4rem 2rem 1rem; opacity: 0; transform: translateY(2rem); transition: opacity .5s, transform .5s var(--ease), bottom var(--mid); }
+.months.show { opacity: 1; transform: none; pointer-events: auto; } .months .k { font-size: 2.8rem; color: var(--text-2); }
+.months .cols { display: grid; grid-template-columns: repeat(12, 1fr); grid-gap: .6rem; align-items: end; }
+.months button { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; min-height: 25rem; border-radius: 1rem; min-width: 6.4rem; }
+.months em { font-style: normal; font-size: 2.8rem; font-weight: 700; line-height: 1.4; } .months i { display: block; width: 66%; border-radius: .6rem .6rem 0 0; background: #7f8fae; transition: background .2s; } .months span { font-size: 2.8rem; line-height: 1.5; color: var(--text-2); white-space: nowrap; }
+.months .on { background: rgba(255, 255, 255, .1); } .months .on i { background: #ffb54a; } .months .on span { color: var(--text); }
+
+/* 寒潮：最冷的日子 */
+.btn.low { justify-content: flex-start; padding: 0 2.4rem; } .btn.low em { font-style: normal; font-weight: 700; margin-left: auto; opacity: 0; transition: opacity .3s; } .btn.low.hit em { opacity: 1; } .btn.low.hit { background: #cfe6f5; color: #10305c; }
+
+/* 泥石流：地形上的人 */
+.label.man > span { transform: translate(-50%, -94%); display: flex; flex-direction: column-reverse; align-items: center; }
+.label.man svg { width: 6.6rem; height: 8.1rem; filter: drop-shadow(0 .3rem .5rem rgba(0, 0, 0, .6)); } .label.man em { font-style: normal; font-weight: 700; font-size: 2.8rem; background: rgba(8, 16, 32, .84); color: var(--c); border-radius: 1rem; padding: .2rem 1.2rem; text-shadow: none; }
+.label.man.run svg { animation: jog .28s ease-in-out infinite alternate; } @keyframes jog { from { transform: translateY(0) rotate(-5deg); } to { transform: translateY(-.8rem) rotate(6deg); } }
+.label.man.lost svg { filter: grayscale(1) brightness(.6); transform: rotate(78deg) scale(.8); transition: transform .5s; } .label.man.lost em { background: var(--bad); color: #2c0603; } .label.man.safe em { background: var(--ok); color: #04210f; }
+
+/* 地震 */
+.label.epi i { position: absolute; width: 4rem; height: 4rem; margin: -2rem; border-radius: 50%; background: #ff4a3a; box-shadow: 0 0 0 .6rem #fff; } .label.epi i::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; border-radius: 50%; border: .6rem solid #ff4a3a; animation: ping 1.6s ease-out infinite; } @keyframes ping { to { transform: scale(2.8); opacity: 0; } }
+.label.epi em { position: absolute; transform: translate(-50%, 3.4rem); left: 0; font-style: normal; font-weight: 700; font-size: 3.4rem; white-space: nowrap; }
+.label.phone > span { transform: translate(-50%, calc(-100% - 2.6rem)); display: flex; align-items: center; background: rgba(8, 16, 32, .9); border-radius: 1.4rem; padding: .9rem 1.8rem .9rem 1.2rem; text-shadow: none; white-space: nowrap; transition: background .2s; } .label.phone svg { width: 4rem; height: 6.4rem; margin-right: 1.2rem; } .label.phone .scr { fill: #44546f; }
+.label.phone b { display: block; font-size: 2.8rem; line-height: 1.3; color: var(--text-2); font-weight: 600; } .label.phone em { display: block; font-style: normal; font-weight: 700; font-size: 3.2rem; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.label.phone::before { content: ""; position: absolute; left: -1rem; top: -1rem; width: 2rem; height: 2rem; border-radius: 50%; background: #fff; box-shadow: 0 0 0 .4rem rgba(8, 16, 32, .8); } .label.phone::after { content: ""; position: absolute; left: -.2rem; bottom: 0; width: .4rem; height: 2.8rem; background: #fff; }
+.label.phone.ring > span { background: #5ce1ff; color: #04202b; } .label.phone.ring b, .label.phone.hit b { color: inherit; } .label.phone.ring .scr { fill: #ffe14a; } .label.phone.ring svg { animation: buzz .16s linear infinite alternate; } @keyframes buzz { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+.label.phone.hit > span { background: #ff8a3c; color: #2b0f00; } .label.phone.hit .scr { fill: #ff4a3a; }
+.label.blind > span { background: var(--bad); color: #2c0603; border-radius: 1rem; padding: .4rem 1.6rem; font-weight: 700; font-size: 3.2rem; text-shadow: none; }
+.wave-key { left: 1rem; top: 3rem; background: rgba(11, 21, 41, .86); border-radius: 1rem; padding: 1rem 2rem; font-size: 2.8rem; display: flex; } .wave-key span { display: flex; align-items: center; } .wave-key span + span { margin-left: 3rem; } .wave-key i { width: 3.4rem; height: 1.2rem; border-radius: .6rem; margin-right: 1rem; }
+.race { display: grid; grid-gap: .8rem; } .race div { display: flex; align-items: center; } .race span { width: 8rem; color: var(--text-2); } .race i { height: 2.6rem; border-radius: 1.3rem; min-width: 1rem; transition: width .15s; } .race .a { background: #5ce1ff; } .race .b { background: #ffb347; }
+.room-box { z-index: 3; pointer-events: none; left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; border-radius: var(--radius-lg); overflow: hidden; background: #dfe6e8; transition: bottom var(--mid); }
+.room, .room svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.room-box .after { opacity: 0; } .room-box.done .after { opacity: 1; } .room-box.done .before { opacity: 0; }
+.room-box.shake .room { animation: quake .11s linear infinite alternate; } @keyframes quake { from { transform: translate(-.9rem, .4rem) rotate(-.25deg); } to { transform: translate(.9rem, -.4rem) rotate(.25deg); } }
+.room-box.shake .swing { animation: swing .5s ease-in-out infinite alternate; } @keyframes swing { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+.alarm { position: absolute; right: 2rem; top: 2rem; display: flex; align-items: center; flex-direction: row-reverse; border-radius: 1.6rem; padding: 1rem 2.4rem; background: rgba(8, 16, 32, .88); font-size: 4rem; font-weight: 700; font-variant-numeric: tabular-nums; } .alarm.ring { background: #ffc846; color: #231a02; } .alarm.hit { background: #ff5a45; color: #fff; }
+
+/* 应急准备 */
+.kit { z-index: 3; left: 1rem; right: 3rem; top: 3rem; bottom: 8.6rem; display: grid; grid-template-rows: 1fr auto; grid-gap: 2rem; }
+.shelf { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 1fr; grid-gap: 1.2rem; min-height: 0; }
+.item { display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--surface); border-radius: var(--radius); pointer-events: auto; padding: .6rem; font-size: 2.8rem; font-weight: 600; line-height: 1.3; transition: transform .2s, background .2s, opacity .3s; min-height: 0; } .item svg { width: 11.6rem; height: 11.6rem; flex: none; margin-bottom: .6rem; } .item:active { transform: scale(.95); }
+.item.in { background: var(--accent); color: var(--on-accent); } .item.now { box-shadow: 0 0 0 .5rem #fff; }
+.bag { display: flex; align-items: center; background: #b5412f; border-radius: 2.4rem; padding: 1.4rem 2rem; box-shadow: inset 0 0 0 .5rem rgba(255, 255, 255, .22); } .bag .cap { width: 17rem; text-align: center; font-weight: 700; font-size: 3.2rem; line-height: 1.3; } .bag .cap small { display: block; font-size: 2.8rem; font-weight: 500; }
+.bag .slots { flex: 1; display: grid; grid-template-columns: repeat(6, 1fr); grid-gap: 1.2rem; } .bag .slot { height: 12.6rem; border-radius: 1.6rem; background: rgba(0, 0, 0, .24); border: .4rem dashed rgba(255, 255, 255, .45); display: flex; align-items: center; justify-content: center; pointer-events: auto; } .bag .slot.full { background: #fff6e6; border: .4rem solid #fff; } .bag .slot svg { width: 9.6rem; height: 9.6rem; animation: pop .35s var(--ease); }
+.kit.bump .bag { animation: bump .3s; } @keyframes bump { 30% { transform: translateX(-1rem); } 70% { transform: translateX(1rem); } }
+.needs { display: grid; grid-template-columns: 1fr 1fr; grid-gap: .8rem; } .needs div { background: var(--surface); border-radius: 1rem; padding: .7rem 1.4rem; font-weight: 600; border-left: .8rem solid var(--surface-3); } .needs div.ok { border-color: var(--ok); }
+.btn .ic { width: 4.4rem; height: 4.4rem; margin-right: 1rem; flex: none; } .btn .ic svg { width: 100%; height: 100%; margin: 0; }
+/* 插画上可以点的地方 */
+.say { color: var(--text); font-size: var(--fs-lead); line-height: 1.5; border-left: .8rem solid var(--ok); padding-left: 2rem; text-wrap: pretty; }
+.spot { pointer-events: auto; cursor: pointer; } .spot .hit { fill: transparent; } .spot .dot { stroke: #fff; stroke-width: 5; } .spot .halo { transform-origin: center; transform-box: fill-box; animation: halo 1.8s ease-out infinite; } .spot path { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; } .spot .pop { display: none; pointer-events: none; } .spot .pop text { fill: #fff; } .spot.on .pop { display: block; animation: rise .25s var(--ease); } .spot.on .halo { animation: none; opacity: 0; }
+.spot.ok .dot, .spot.ok .halo, .spot.ok rect { fill: #15834a; } .spot.no .dot, .spot.no .halo, .spot.no rect { fill: #c8372b; } @keyframes halo { from { transform: scale(1); opacity: .7; } to { transform: scale(1.7); opacity: 0; } }
+.room-box .before, .room-box .after { transition: opacity .5s; } .room .water { transform: translateY(650px); transition: transform 2.6s ease-in-out; } .room-box.done .water { transform: translateY(556px); } .room .mud { transform: translateY(240px); transition: transform 1.5s ease-in .5s; } .room-box.done .mud { transform: none; }
+.room .bend { animation: bend .7s ease-in-out infinite alternate; } @keyframes bend { from { transform: rotate(6deg); } to { transform: rotate(17deg); } } .room .rain { animation: rainfall .34s linear infinite; } @keyframes rainfall { from { transform: translate(17px, -40px); } to { transform: translate(-17px, 40px); } } .room .snow { animation: snowfall 5s linear infinite; } @keyframes snowfall { from { transform: translateY(-60px); } to { transform: translateY(67px); } } .room .smoke { animation: smoke 2.4s ease-in-out infinite alternate; } @keyframes smoke { to { transform: translate(12px, -10px); } }
+.label.man.past { opacity: .6; }

@@ -1,0 +1,15 @@
+{
+  "title": "气压带和风带 · 高中地理可视化课件",
+  "name": "气压带和风带",
+  "output": "14-气压带和风带.html",
+  "book": "高中选择性必修1",
+  "credit": "气压和风：NOAA NCEP/NCAR 再分析资料；降水：© 2016 GPCP；台站：WMO、NOAA；气候分类和格点气候：Beck 等（2023），CC BY 4.0",
+  "omit": ["earth_night.jpg", "earth_day_january.jpg"],
+  "scenes": [
+    {"name": "三圈环流", "chapter": "第三章 大气的运动", "section": "第二节 气压带和风带", "file": "scenes/s1-cells.js"},
+    {"name": "气压带和风带", "chapter": "第三章 大气的运动", "section": "第二节 气压带和风带", "file": "scenes/s2-belts.js"},
+    {"name": "气压带和风带的季节移动", "chapter": "第三章 大气的运动", "section": "第二节 气压带和风带", "file": "scenes/s3-season.js"},
+    {"name": "海陆分布与季风环流", "chapter": "第三章 大气的运动", "section": "第二节 气压带和风带", "file": "scenes/s4-monsoon.js"},
+    {"name": "气压带和风带对气候的影响", "chapter": "第三章 大气的运动", "section": "第三节 气压带和风带对气候的影响", "file": "scenes/s5-climate.js"}
+  ]
+}

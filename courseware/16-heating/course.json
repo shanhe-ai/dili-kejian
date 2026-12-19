@@ -1,0 +1,15 @@
+{
+  "title": "大气受热与热力环流 · 高中地理可视化课件",
+  "name": "大气受热与热力环流",
+  "output": "16-大气受热与热力环流.html",
+  "book": "高中必修第一册",
+  "credit": "模型为示意图，未按真实比例；能量比例：NASA；月球温度：国内教材通用数值（NASA 月球数据表的赤道范围为 95–390 K）",
+  "omit": ["earth_night.jpg", "earth_day_january.jpg", "earth_day_july.jpg", "milkyway.jpg"],
+  "scenes": [
+    { "name": "大气的受热过程", "chapter": "第二章 地球上的大气", "section": "第二节 大气受热过程和大气运动", "file": "scenes/s1-heating.js" },
+    { "name": "大气的保温作用", "chapter": "第二章 地球上的大气", "section": "第二节 大气受热过程和大气运动", "file": "scenes/s2-blanket.js" },
+    { "name": "热力环流的形成", "chapter": "第二章 地球上的大气", "section": "第二节 大气受热过程和大气运动", "file": "scenes/s3-cell.js" },
+    { "name": "海陆风 山谷风和城市热岛", "title": "海陆风、山谷风和城市热岛", "chapter": "第二章 地球上的大气", "section": "第二节 大气受热过程和大气运动", "file": "scenes/s4-local.js" },
+    { "name": "风的形成", "chapter": "第二章 地球上的大气", "section": "第二节 大气受热过程和大气运动", "file": "scenes/s5-wind.js" }
+  ]
+}

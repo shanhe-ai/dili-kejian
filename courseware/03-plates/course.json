@@ -1,0 +1,15 @@
+{
+  "title": "海陆与板块 · 初中地理可视化课件",
+  "name": "海陆与板块",
+  "output": "03-海陆与板块.html",
+  "book": "七年级上册",
+  "credit": "卫星影像：NASA　地形、火山：NOAA　地震：USGS　板块边界：Bird 2003（Ahlenius 整理，ODC-BY）　大陆重建：Müller 等 2019（CC BY 4.0）　海岸线：Natural Earth",
+  "omit": ["earth_night.jpg", "earth_day_january.jpg"],
+  "scenes": [
+    { "name": "海陆比例", "chapter": "第三章 陆地和海洋", "section": "第一节 大洲和大洋", "file": "scenes/s1-ratio.js" },
+    { "name": "海底地形", "chapter": "第三章 陆地和海洋", "section": "第二节 世界的地形", "file": "scenes/s2-seafloor.js" },
+    { "name": "大陆漂移", "chapter": "第三章 陆地和海洋", "section": "第三节 海陆的变迁", "file": "scenes/s3-drift.js" },
+    { "name": "板块与火山地震", "chapter": "第三章 陆地和海洋", "section": "第三节 海陆的变迁", "file": "scenes/s4-plates.js" },
+    { "name": "造山和裂谷", "chapter": "第三章 陆地和海洋", "section": "第三节 海陆的变迁", "file": "scenes/s5-collide.js" }
+  ]
+}

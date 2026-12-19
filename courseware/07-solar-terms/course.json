@@ -1,0 +1,12 @@
+{
+  "title": "二十四节气 · 初中地理可视化课件",
+  "name": "二十四节气",
+  "output": "07-二十四节气.html",
+  "book": "八年级下册",
+  "credit": "卫星影像：NASA；气温和降水资料：NOAA",
+  "scenes": [
+    { "name": "节气在公转轨道上的位置", "chapter": "跨学科主题学习", "section": "了解二十四节气", "file": "scenes/s1-orbit.js" },
+    { "name": "节气与昼长影子", "title": "节气与昼长、影子", "chapter": "跨学科主题学习", "section": "了解二十四节气", "file": "scenes/s2-shadow.js", "omit": ["earth_day_january.jpg", "earth_day_july.jpg", "earth_night.jpg"] },
+    { "name": "节气与农事物候", "title": "节气与农事、物候", "chapter": "跨学科主题学习", "section": "了解二十四节气", "file": "scenes/s3-farm.js", "omit": ["earth_day_january.jpg", "earth_day_july.jpg", "earth_night.jpg"] }
+  ]
+}

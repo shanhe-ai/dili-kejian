@@ -1,0 +1,32 @@
+/* 《水循环》自己的样式；版式和控件沿用外壳 */
+.no-view .brief::before { right: 0; }
+.stage-note { right: 2.4rem; bottom: 1.6rem; padding: .6rem 1.6rem; border-radius: 1rem; background: rgba(5, 10, 22, .62); }
+.verdict { text-wrap: pretty; } .verdict b { font-weight: 700; } .verdict small { display: block; font-size: var(--fs-small); font-weight: 400; color: var(--text-2); line-height: 1.4; margin-top: .4rem; }
+.label.part > span { background: rgba(8, 15, 30, .84); padding: .5rem 1.3rem; border-radius: .8rem; font-size: 3rem; font-weight: 600; text-shadow: none; border-left: .7rem solid var(--c, var(--accent)); }
+.label.link > span { background: var(--c); color: #0a1426; padding: .4rem 1.6rem; border-radius: 1.1rem; font-size: 3.2rem; font-weight: 700; text-shadow: none; box-shadow: 0 .3rem 1rem rgba(0, 0, 0, .45); }
+.label.link { transition: opacity .22s; } .label.link.dim { opacity: .55; } .label.link.hide { opacity: 0; }
+
+.label.drop > span { transform: translate(-50%, calc(-100% - 3.6rem)); background: #fff; color: #0a1426; padding: .5rem 1.8rem; border-radius: 1.2rem; font-size: 3.6rem; font-weight: 700; text-shadow: none; box-shadow: 0 .4rem 1.6rem rgba(0, 0, 0, .5); }
+.label.drop > span::after { content: ""; position: absolute; left: 50%; top: 100%; margin-left: -1.1rem; border: 1.1rem solid transparent; border-top-color: #fff; border-bottom: 0; }
+.paper-board { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; background: var(--paper); border-radius: var(--radius-lg); overflow: hidden; transition: bottom var(--mid); }
+.paper-board svg { display: block; width: 100%; height: 100%; } .paper-board text { font-family: var(--font); }
+
+/* 场景 2 */
+.hundred { display: grid; grid-template-columns: repeat(20, 1fr); grid-gap: .6rem; background: var(--surface); border-radius: var(--radius); padding: 1.6rem; } .hundred i { display: block; height: 2.6rem; border-radius: .5rem; background: #5cb8ff; animation: rise .4s both; } .hundred .land { background: #ff8a7a; }
+.stack { display: flex; height: 8.4rem; border-radius: var(--radius); overflow: hidden; color: #0a1426; font-weight: 700; } .stack > div { display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.2; background: var(--c); min-width: 0; overflow: hidden; white-space: nowrap; transition: width .25s; } .stack span { font-size: 2.8rem; font-weight: 600; } .stack .stack b, .ctrl .stack b { font-size: 3.4rem; color: #0a1426; }
+
+/* 流量过程线 */
+.low-panel, .full-panel { z-index: 3; }
+.low-panel { left: 1rem; right: 3rem; bottom: 2rem; height: 42rem; transition: bottom var(--mid); }
+.graph { height: 100%; background: rgba(245, 248, 251, .97); border-radius: var(--radius-lg); overflow: hidden; min-width: 0; min-height: 0; } .graph svg { display: block; width: 100%; height: 100%; }
+.graph text { font-family: var(--font); fill: #1c2b40; dominant-baseline: central; font-size: 28px; pointer-events: none; font-variant-numeric: tabular-nums; } .graph .cap { font-weight: 700; } .graph .b { font-weight: 700; font-size: 30px; } .graph .soft { fill: #56677f; } .graph .ttl { font-size: 34px; font-weight: 700; }
+.stage-note.over { bottom: 45rem; }
+.full-panel { left: 1rem; right: 3rem; top: 3rem; bottom: 9rem; display: grid; grid-gap: 1.6rem; }
+.badge { right: 4rem; top: 3rem; background: rgba(11, 21, 41, .86); border-radius: var(--radius-lg); padding: .8rem 2.6rem; font-size: 4.6rem; line-height: 1.35; font-weight: 700; font-variant-numeric: tabular-nums; }
+.facts { background: var(--surface); border-radius: var(--radius); padding: .4rem 2rem; } .facts > div { display: grid; grid-template-columns: 11.4rem 1fr; align-items: center; min-height: 6rem; padding: .6rem 0; font-size: 3rem; line-height: 1.3; font-weight: 600; } .facts > div + div { border-top: .1rem solid var(--line); } .facts i { font-style: normal; font-size: 2.8rem; font-weight: 400; color: var(--text-2); }
+.five { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-gap: 1rem; } .five .btn { padding: 0 .4rem; font-size: 2.9rem; min-width: 0; } .five .btn.on { background: var(--c); color: #0a1426; } .five .btn:nth-child(1), .five .btn:nth-child(2) { grid-column: span 1; }
+
+.legend4 { display: flex; justify-content: space-between; font-size: 2.8rem; line-height: 1.2; font-weight: 600; } .legend4 span::before { content: ""; display: inline-block; width: 2rem; height: 2rem; border-radius: .4rem; background: var(--c); margin-right: .7rem; vertical-align: -.2rem; }
+.hundred .off { opacity: .22; } .paper-board.live, .full-panel.pick .graph { pointer-events: auto; touch-action: none; } .full-panel .graph { transition: opacity .3s; } .full-panel .dim { opacity: .6; } .full-panel .lit { box-shadow: 0 0 0 .6rem var(--accent); }
+.tour .btn { padding: 0 1rem; min-width: 0; } .tour .btn:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.graph svg, .paper-board svg { pointer-events: none; }

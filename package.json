@@ -1,0 +1,21 @@
+{
+  "name": "dili-kejian",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "地理课件 · 中学自然地理交互式可视化课件（离线单文件 HTML）",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "package:release": "node scripts/package-release.mjs",
+    "preview": "node scripts/preview.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

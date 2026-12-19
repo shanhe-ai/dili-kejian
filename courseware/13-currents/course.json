@@ -1,0 +1,16 @@
+{
+  "title": "洋流 · 高中地理可视化课件",
+  "name": "洋流",
+  "output": "13-洋流.html",
+  "book": "高中选择性必修1",
+  "credit": "表层洋流：NOAA 全球漂流浮标计划，Laurindo 等（2017），CC BY 4.0；海面水温、风、降水和海水剖面：NOAA；叶绿素：NASA",
+  "omit": ["earth_night.jpg", "earth_day_january.jpg"],
+  "scenes": [
+    {"name": "洋流是怎样流的", "chapter": "第四章 水的运动", "section": "第二节 洋流", "file": "scenes/s1-drift.js"},
+    {"name": "洋流的分布规律", "chapter": "第四章 水的运动", "section": "第二节 洋流", "file": "scenes/s2-pattern.js"},
+    {"name": "洋流为什么这样流", "chapter": "第四章 水的运动", "section": "第二节 洋流", "file": "scenes/s3-cause.js"},
+    {"name": "寒流暖流与气候", "title": "寒流、暖流与气候", "chapter": "第四章 水的运动", "section": "第二节 洋流", "file": "scenes/s4-climate.js"},
+    {"name": "渔场与航行", "chapter": "第四章 水的运动", "section": "第二节 洋流", "file": "scenes/s5-fishing.js"},
+    {"name": "厄尔尼诺和拉尼娜", "chapter": "第四章 水的运动", "section": "第三节 海—气相互作用", "file": "scenes/s6-enso.js"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "地球 · 初中地理可视化课件",
+  "name": "地球",
+  "output": "01-地球.html",
+  "book": "七年级上册",
+  "credit": "卫星影像：NASA",
+  "scenes": [
+    { "name": "地球仪与地轴", "chapter": "第一章 地球", "section": "第二节 地球与地球仪", "file": "scenes/s1-globe.js", "omit": ["earth_night.jpg", "earth_day_january.jpg"] },
+    { "name": "经线纬线和经纬度", "title": "经线、纬线和经纬度", "chapter": "第一章 地球", "section": "第二节 地球与地球仪", "file": "scenes/s2-grid.js", "omit": ["earth_night.jpg", "earth_day_january.jpg"] },
+    { "name": "用经纬网定位", "chapter": "第一章 地球", "section": "第二节 地球与地球仪", "file": "scenes/s3-locate.js", "omit": ["earth_night.jpg", "earth_day_january.jpg"] },
+    { "name": "自转", "chapter": "第一章 地球", "section": "第三节 地球的运动", "file": "scenes/s4-spin.js", "omit": ["earth_day_january.jpg"] },
+    { "name": "公转与四季", "chapter": "第一章 地球", "section": "第三节 地球的运动", "file": "scenes/s5-orbit.js" },
+    { "name": "五带与极昼极夜", "chapter": "第一章 地球", "section": "第三节 地球的运动", "file": "scenes/s6-zones.js", "omit": ["earth_day_january.jpg"] }
+  ]
+}

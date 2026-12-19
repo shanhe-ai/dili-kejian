@@ -1,0 +1,15 @@
+{
+  "title": "河流 · 初中地理可视化课件",
+  "name": "河流",
+  "output": "08-河流.html",
+  "book": "八年级上册",
+  "credit": "降水资料：NOAA　照片：NASA　其余画面为示意模型",
+  "omit": ["earth_night.jpg", "earth_day_january.jpg", "earth_day_july.jpg", "milkyway.jpg"],
+  "scenes": [
+    { "name": "外流河和内流河", "title": "外流河、内流河和湖水变咸", "chapter": "第二章 中国的自然环境", "section": "第三节 河流与湖泊", "file": "scenes/s1-basin.js" },
+    { "name": "汛期和结冰期", "title": "汛期、结冰期和含沙量", "chapter": "第二章 中国的自然环境", "section": "第三节 河流与湖泊", "file": "scenes/s2-season.js" },
+    { "name": "地上河的形成", "chapter": "第二章 中国的自然环境", "section": "第三节 河流与湖泊", "file": "scenes/s3-levee.js" },
+    { "name": "水土流失对照实验", "book": "八年级下册", "chapter": "第七章 北方地区", "section": "第三节 世界最大的黄土堆积区——黄土高原", "file": "scenes/s4-erosion.js" },
+    { "name": "束水攻沙", "chapter": "第二章 中国的自然环境", "section": "跨学科主题学习：探究“束水攻沙”原理", "file": "scenes/s5-squeeze.js" }
+  ]
+}

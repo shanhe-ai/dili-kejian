@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build & release output (run `npm run build` / `npm run package:release` to generate)
+dist/
+release/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs & temporary files
+*.log
+tmp/
+.cache/
+__pycache__/
+*.pyc

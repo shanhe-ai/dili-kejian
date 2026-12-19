@@ -1,0 +1,15 @@
+{
+  "title": "水循环 · 高中地理可视化课件",
+  "name": "水循环",
+  "output": "20-水循环.html",
+  "book": "高中必修第一册",
+  "credit": "水循环模型和流量过程线为示意图，未按真实比例",
+  "omit": ["earth_night.jpg", "earth_day_january.jpg", "earth_day_july.jpg", "milkyway.jpg"],
+  "scenes": [
+    { "name": "水循环的环节", "chapter": "第三章 地球上的水", "section": "第一节 水循环", "file": "scenes/s1-links.js" },
+    { "name": "三种水循环", "chapter": "第三章 地球上的水", "section": "第一节 水循环", "file": "scenes/s2-three.js" },
+    { "name": "人类活动的影响", "chapter": "第三章 地球上的水", "section": "第一节 水循环；第五章 问题研究 如何让城市不再‘看海’", "file": "scenes/s3-human.js" },
+    { "name": "河流的补给", "book": "高中选择性必修1", "chapter": "第四章 水的运动", "section": "第一节 陆地水体及其相互关系", "file": "scenes/s4-supply.js" },
+    { "name": "河流 湖泊和地下水", "title": "河流、湖泊和地下水", "book": "高中选择性必修1", "chapter": "第四章 水的运动", "section": "第一节 陆地水体及其相互关系", "file": "scenes/s5-ground.js" }
+  ]
+}

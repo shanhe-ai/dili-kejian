@@ -1,0 +1,13 @@
+{
+  "title": "极地 · 初中地理可视化课件",
+  "name": "极地",
+  "output": "10-极地.html",
+  "book": "七年级下册",
+  "credit": "卫星影像：NASA　冰面与基岩高程：NOAA ETOPO 2022　海冰：NSIDC 海冰指数　考察站位置：COMNAP",
+  "omit": ["earth_day_january.jpg"],
+  "scenes": [
+    { "name": "南极和北极的不同", "chapter": "第十一章 极地地区", "section": "极地地区", "file": "scenes/s1-poles.js", "omit": ["earth_night.jpg"] },
+    { "name": "极昼极夜与科学考察", "chapter": "第十一章 极地地区", "section": "极地地区", "file": "scenes/s2-season.js" },
+    { "name": "正在消融的冰", "chapter": "第十一章 极地地区", "section": "极地地区", "file": "scenes/s3-melt.js", "omit": ["earth_night.jpg"] }
+  ]
+}

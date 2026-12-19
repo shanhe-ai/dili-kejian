@@ -1,0 +1,24 @@
+.terrain-layer { background: radial-gradient(ellipse at 66% 46%, #24456e 0%, #12233f 46%, #050a16 84%); }
+.stage-note { right: 2.4rem; bottom: 1.6rem; padding: .6rem 1.6rem; border-radius: 1rem; background: rgba(5, 10, 22, .66); }
+.verdict { text-wrap: pretty; transition: background .25s; }
+.label.part > span { background: rgba(8, 15, 30, .86); padding: .5rem 1.3rem; border-radius: .8rem; font-size: 3rem; font-weight: 600; text-shadow: none; border-left: .7rem solid var(--c, var(--accent)); }
+.label.pin > span { transform: translate(-50%, -100%); } .label.pin b { display: block; background: rgba(8, 15, 30, .9); padding: .5rem 1.5rem; border-radius: .9rem; font-size: 3.2rem; font-weight: 700; text-shadow: none; border-bottom: .6rem solid var(--c, var(--accent)); }
+.label.pin span::after { content: ""; display: block; width: .4rem; height: 4.6rem; background: var(--c, var(--accent)); margin: 0 auto; }
+.fact { background: var(--surface); border-radius: var(--radius); padding: 1.4rem 2rem 1.6rem; font-size: var(--fs-body); line-height: 1.45; text-wrap: pretty; }
+.fact i { font-style: normal; display: inline-block; font-size: 2.8rem; line-height: 1; font-weight: 700; border-radius: .7rem; padding: .6rem 1.1rem; margin-right: 1.2rem; }
+.fact i.book { background: var(--ok); color: #04210f; } .fact i.more { background: #8ec8ff; color: #04182c; } .fact b { color: var(--text); }
+.split { display: flex; height: 7.2rem; border-radius: var(--radius); overflow: hidden; font-weight: 700; font-size: 3.2rem; line-height: 7.2rem; color: #08172a; }
+.split > div { padding: 0 1.4rem; white-space: nowrap; overflow: hidden; } .split > div + div { text-align: right; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; grid-gap: 1.2rem; } .duo .readout { padding: 1.2rem 1.8rem; border-left: .9rem solid var(--c, var(--accent)); } .duo .readout .v { font-size: 5rem; } .duo .readout .v small { font-size: 2.8rem; margin-left: .5rem; }
+/* 场景 1：过程线 */
+.hydro { left: 0; right: 3rem; bottom: 2.2rem; height: 37rem; background: rgba(12, 23, 43, .95); border-radius: var(--radius-lg); overflow: hidden; transition: bottom var(--mid); }
+.hydro svg { display: block; width: 100%; height: 100%; } .hydro text, .sec text { font-family: var(--font); }
+.tank { left: 1rem; top: 3rem; width: 21rem; background: rgba(12, 23, 43, .9); border-radius: var(--radius); padding: 1.4rem 1.6rem; text-align: center; font-size: var(--fs-small); line-height: 1.3; color: var(--text-2); }
+.tank b { display: block; font-size: 4.4rem; line-height: 1.2; color: var(--text); font-variant-numeric: tabular-nums; }
+.month { right: 3rem; top: 3rem; background: rgba(12, 23, 43, .9); border-radius: var(--radius); padding: 1rem 2.4rem; text-align: center; font-size: var(--fs-small); color: var(--text-2); line-height: 1.3; } .month b { display: block; font-size: 5.2rem; line-height: 1.2; color: var(--text); font-variant-numeric: tabular-nums; }
+/* 场景 2：小图 */
+.inset { right: 3rem; top: 3rem; width: 60rem; background: rgba(12, 23, 43, .95); border-radius: var(--radius-lg); padding: 1.4rem 1.6rem 1rem; } .inset svg { display: block; width: 100%; } .inset text { font-family: var(--font); } .inset .cap { font-size: var(--fs-small); color: var(--text-2); line-height: 1.35; padding: 0 .6rem .4rem; }
+.trio { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-gap: 1.2rem; } .trio .btn, .quad .btn { padding: 0 .6rem; } .quad { display: grid; grid-template-columns: 1fr 1fr; grid-gap: 1.2rem; }
+.dust { position: absolute; left: 0; top: 0; right: 0; bottom: 0; opacity: 0; background: linear-gradient(90deg, rgba(214, 168, 98, 0), rgba(214, 168, 98, .5) 26%, rgba(190, 140, 76, .34) 62%, rgba(214, 168, 98, .52)); transition: opacity .8s; } .dust.on { opacity: 1; }
+.label.tap > span { pointer-events: auto; cursor: pointer; } .label.tap > span::before { content: ""; position: absolute; left: -.6rem; right: -.6rem; top: -1.4rem; bottom: -1.4rem; }
+.part-row { display: flex; align-items: center; background: var(--surface); border-radius: var(--radius); border-left: .9rem solid var(--c); padding: 1.6rem 1.8rem; font-size: var(--fs-body); line-height: 1.35; } .part-row b { flex: none; width: 11.4rem; color: var(--c); }

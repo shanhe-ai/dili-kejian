@@ -1,0 +1,66 @@
+/* 《二十四节气》自己的样式；版式和控件沿用外壳 */
+.label.term > span { text-align: center; line-height: 1.15; }
+.label.term b { display: block; font-size: 3rem; font-weight: 600; color: #dfe9f8; }
+.label.term small { display: block; font-size: 2.8rem; color: #a9bbd8; }
+.label.term.plain small { display: none; }
+.label.term.main b { font-size: 3.4rem; font-weight: 700; color: #fff; }
+.label.term.now b { color: #231a02; background: var(--accent); border-radius: 1rem; padding: .3rem 1rem; text-shadow: none; font-weight: 700; }
+.label.season { font-size: 6rem; font-weight: 700; color: var(--c); }
+.label.deg15 { font-size: 4.4rem; font-weight: 700; color: var(--accent); }
+.label.small { font-size: 2.8rem; color: var(--text-2); }
+
+.kind { display: inline-block; font-size: 2.8rem; line-height: 1.3; font-weight: 700; color: #16202e; background: var(--c); border-radius: 1rem; padding: .3rem 1.4rem; white-space: nowrap; }
+.now-card { left: 1rem; right: 3rem; bottom: 2.4rem; min-height: 16.4rem; display: flex; align-items: center; background: var(--surface); border-radius: var(--radius-lg); padding: 1.6rem 3rem; }
+.now-card .a { width: 40rem; flex: none; border-right: .1rem solid var(--line); margin-right: 3rem; }
+.now-card .v { font-size: 6.4rem; line-height: 1.2; font-weight: 700; color: var(--accent); white-space: nowrap; }
+.now-card .d { font-size: 3.4rem; line-height: 1.3; color: var(--text); white-space: nowrap; }
+.now-card.between .v { font-size: 5rem; color: var(--text); }
+.now-card .b p { font-size: 3.2rem; line-height: 1.4; margin-top: .8rem; text-wrap: pretty; }
+
+.sol-table { left: 1rem; right: 3rem; bottom: 2.4rem; background: var(--surface); border-radius: var(--radius-lg); overflow: hidden; animation: rise var(--mid) var(--ease) both; }
+.sol-table table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 3rem; line-height: 1.2; }
+.sol-table th, .sol-table td { padding: 1.5rem 0; text-align: center; font-weight: 600; border-top: .1rem solid var(--line); }
+.sol-table tr:first-child > * { border-top: 0; } .sol-table tr > *:first-child { width: 14rem; } .sol-table th { color: var(--text-2); }
+.sol-table .good td { color: var(--ok); font-weight: 700; } .sol-table tr:last-child td { color: #ffb09a; }
+
+/* 点节气看讲解 */
+.slot { left: 0; top: 0; width: 9.2rem; height: 6.8rem; padding: 0; border: 0; border-radius: 1.4rem; background: #2a3f68; color: var(--text); display: flex; align-items: center; justify-content: center; pointer-events: auto; line-height: 1.05; }
+.slot small { font-size: 2.8rem; line-height: 1.05; font-weight: 600; } .slot b { font-size: 3.4rem; font-weight: 700; white-space: nowrap; }
+.slot.main { background: var(--text); color: var(--sky-1); } .slot.on { background: var(--accent); color: #231a02; z-index: 2; }
+.side-card { background: var(--surface); border-radius: var(--radius-lg); padding: 2rem 2.4rem 2.2rem; }
+.side-card .top { display: flex; align-items: baseline; margin-bottom: 1.2rem; } .side-card .top b { font-size: 5.6rem; line-height: 1.2; font-weight: 700; color: var(--accent); margin-right: 2rem; white-space: nowrap; } .side-card .top span { font-size: 3.2rem; white-space: nowrap; }
+.side-card .lore p { font-size: 3.2rem; line-height: 1.4; margin-top: 1rem; }
+
+/* 场景二、三的户外画面 */
+.outdoor .brief::before { right: -9rem; background: linear-gradient(90deg, rgba(5, 10, 22, .95) 84%, rgba(5, 10, 22, 0)); }
+.no-view .brief::before { background: none; } .outdoor .stage-ui { z-index: 3; }
+.tag-note { background: rgba(11, 21, 41, .82); border-radius: 1rem; padding: .6rem 1.6rem; font-size: 2.8rem; line-height: 1.35; color: var(--text); }
+.clock-note { left: 1rem; right: 31rem; bottom: 2.4rem; text-align: right; } .clock-note .tag-note { position: static; display: inline-block; text-align: left; }
+.label.arcname { font-size: 3.2rem; font-weight: 700; color: var(--c); } .label.arcname > span { transform: translate(-100%, -50%); }
+.label.slabname { font-size: 3rem; font-weight: 700; color: var(--c); }
+.label.dirn > span { font-size: 4rem; font-weight: 700; color: #fff; }
+.card .v small { font-size: 3rem; font-weight: 600; color: var(--text-2); margin-left: 1.4rem; }
+.cards { left: 1rem; right: 3rem; bottom: 2.4rem; display: grid; grid-gap: 1.6rem; }
+.cards.trio { height: 24rem; grid-template-columns: .74fr 1.1fr 1.1fr; }
+.card { background: var(--surface); border-radius: var(--radius-lg); padding: 1.4rem 2.2rem 1.2rem; display: flex; flex-direction: column; min-width: 0; }
+.card .k { font-size: 2.8rem; color: var(--text-2); line-height: 1.3; } .card .v { font-size: 4.4rem; font-weight: 700; line-height: 1.3; white-space: nowrap; }
+.card.hit .v { color: var(--accent); } .card .pic { flex: 1; min-height: 0; } .card .pic svg { display: block; width: 100%; height: 100%; } .card .pic p { font-size: 3.2rem; line-height: 1.5; }
+.card text { font-family: var(--font); }
+.hour { right: 3rem; bottom: 2.4rem; background: rgba(11, 21, 41, .86); border-radius: var(--radius-lg); padding: .8rem 3rem; min-width: 26rem; text-align: center; font-size: 6.4rem; line-height: 1.3; font-weight: 700; font-variant-numeric: tabular-nums; }
+.strip svg { display: block; width: 100%; height: 100%; border-radius: var(--radius-lg); background: #f5f8fb; } .strip text { font-family: var(--font); }
+.chart-fill { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; display: grid; pointer-events: auto; }
+
+
+/* 场景三 */
+.now-card.in { position: static; min-height: 0; height: 100%; }
+.chart-fill.stack { grid-template-rows: minmax(0, 1fr) 24rem; grid-row-gap: 1.6rem; }
+.nums { display: flex; font-size: 3.2rem; line-height: 1.2; color: var(--text-2); } .nums b { font-size: 5.2rem; color: var(--text); font-variant-numeric: tabular-nums; } .nums span { width: 34rem; white-space: nowrap; } .nums .t { color: #ff8f87; } .nums .r { color: #6cb8f5; }
+.ctrl .btn.on { background: var(--text); color: var(--sky-1); }
+.now-card.farm { min-height: 25rem; } .now-card.farm .a { width: 33rem; } .now-card.farm .v { font-size: 6rem; line-height: 1.15; }
+.crop { font-size: 2.8rem; line-height: 1.3; color: var(--text-2); margin-top: 1rem; } .crop b { display: block; font-size: 3.4rem; color: #a6e08a; white-space: nowrap; }
+.lore p { display: flex; } .now-card .lore p { font-size: 3.4rem; line-height: 1.4; margin-top: .9rem; } .now-card .lore p:first-child { margin-top: 0; } .lore i { font-style: normal; flex: none; width: 9.4rem; color: var(--accent); font-weight: 700; } .lore small { font-size: 2.8rem; color: var(--text-2); }
+.chart-fill.bins { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; grid-gap: 1.8rem; }
+.bin { pointer-events: auto; opacity: .82; transition: opacity .3s; display: flex; flex-direction: column; min-width: 0; min-height: 0; text-align: left; background: var(--surface); border: .4rem solid var(--c); border-radius: var(--radius-lg); padding: 0; overflow: hidden; color: var(--text); }
+.bin .hd { background: var(--c); color: #16202e; padding: 1rem 2.4rem 1.2rem; } .bin .hd b { display: block; font-size: 3.8rem; line-height: 1.25; } .bin .hd small { display: block; font-size: 2.8rem; line-height: 1.3; }
+.bin .list { padding: 1rem 1.2rem; display: flex; flex-wrap: wrap; align-content: flex-start; } .term-chip { font-size: 3.4rem; line-height: 1; font-weight: 700; border: 0; border-radius: 1.2rem; min-width: 11rem; height: 6.6rem; padding: 0 1.6rem; margin: .6rem; background: #2a3f68; color: var(--text); transition: opacity .3s, transform .3s; } .term-chip.off { opacity: 0; transform: scale(.6); } .term-chip.on { background: var(--c); color: #16202e; }
+.bin.yes { opacity: 1; box-shadow: 0 0 0 .5rem var(--c); }

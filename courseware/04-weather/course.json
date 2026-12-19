@@ -1,0 +1,60 @@
+{
+  "title": "气温与降水 · 初中地理可视化课件",
+  "name": "气温与降水",
+  "output": "04-气温与降水.html",
+  "book": "七年级上册",
+  "credit": "气温和降水资料：NASA POWER（CC BY 4.0）、NOAA",
+  "omit": [
+    "earth_night.jpg"
+  ],
+  "scenes": [
+    {
+      "name": "天气符号",
+      "chapter": "第四章 天气与气候",
+      "section": "第一节 多变的天气",
+      "file": "scenes/s1-symbols.js",
+      "omit": [
+        "earth_day_january.jpg",
+        "earth_day_july.jpg"
+      ]
+    },
+    {
+      "name": "气温曲线",
+      "chapter": "第四章 天气与气候",
+      "section": "第二节 气温的变化与分布",
+      "file": "scenes/s2-temperature.js",
+      "omit": [
+        "earth_day_january.jpg",
+        "earth_day_july.jpg"
+      ]
+    },
+    {
+      "name": "等温线和世界气温分布",
+      "chapter": "第四章 天气与气候",
+      "section": "第二节 气温的变化与分布",
+      "file": "scenes/s3-isotherm.js",
+      "omit": [
+        "earth_day_january.jpg"
+      ]
+    },
+    {
+      "name": "降水量柱状图",
+      "chapter": "第四章 天气与气候",
+      "section": "第三节 降水的变化与分布",
+      "file": "scenes/s4-rain.js",
+      "omit": [
+        "earth_day_january.jpg",
+        "earth_day_july.jpg"
+      ]
+    },
+    {
+      "name": "世界降水分布和地形雨",
+      "chapter": "第四章 天气与气候",
+      "section": "第三节 降水的变化与分布；第四节 世界的气候",
+      "file": "scenes/s5-world.js",
+      "omit": [
+        "earth_day_january.jpg"
+      ]
+    }
+  ]
+}

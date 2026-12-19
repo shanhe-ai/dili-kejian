@@ -1,0 +1,12 @@
+{
+  "title": "水利工程 · 初中地理可视化课件",
+  "name": "水利工程",
+  "output": "11-水利工程.html",
+  "book": "八年级上册",
+  "credit": "都江堰分水数据：《都江堰志》；模型为示意",
+  "scenes": [
+    { "name": "水库怎样调节水量", "chapter": "第三章 中国的自然资源", "section": "第二节 水资源", "file": "scenes/s1-reservoir.js" },
+    { "name": "都江堰怎样分水排沙", "chapter": "第五章 建设美丽中国", "section": "第一节 自然灾害与防灾减灾", "file": "scenes/s2-dujiangyan.js" },
+    { "name": "坎儿井为什么修在地下", "book": "八年级下册", "chapter": "第九章 西北地区", "section": "第一节 自然特征与农业", "file": "scenes/s3-karez.js" }
+  ]
+}

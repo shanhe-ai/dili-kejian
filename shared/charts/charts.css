@@ -1,0 +1,17 @@
+/* 统计图的容器。图本身是 SVG，等比铺满容器 */
+.chart { position: relative; overflow: hidden; border-radius: var(--radius-lg); min-width: 0; min-height: 0; pointer-events: auto; }
+.chart.paper { background: var(--paper); } .chart.night { background: var(--surface); }
+.chart svg { display: block; width: 100%; height: 100%; touch-action: none; }
+.chart text { font-family: var(--font); font-variant-numeric: tabular-nums; }
+.chart-pair { display: grid; grid-gap: 1.6rem; min-height: 0; }
+.chart-pair.row { grid-template-columns: 1fr 1fr; } .chart-pair.column { grid-template-rows: 1fr 1fr; }
+/* 放进演示区并铺满：<div class="chart-fill"> */
+.chart-fill { left: 1rem; right: 3rem; top: 3rem; bottom: 3rem; display: grid; grid-gap: 1.6rem; pointer-events: auto; }
+
+.chart-table { border-radius: var(--radius); overflow: hidden; pointer-events: auto; background: var(--surface); }
+.chart-table.paper { background: var(--paper); color: var(--ink); }
+.chart-table table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 2.8rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.chart-table th, .chart-table td { padding: 1.1rem 0; text-align: center; border-top: .1rem solid var(--line); border-left: .1rem solid var(--line); font-weight: 600; transition: background var(--fast); }
+.chart-table tr:first-child > * { border-top: 0; } .chart-table tr > *:first-child { border-left: 0; width: 15rem; white-space: nowrap; }
+.chart-table th { color: var(--text-2); } .chart-table.paper th { color: var(--ink-2); } .chart-table.paper th, .chart-table.paper td { border-color: #d3dce6; }
+.chart-table .hot, .chart-table th.hot { background: var(--accent); color: var(--on-accent); }

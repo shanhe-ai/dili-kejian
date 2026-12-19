@@ -1,0 +1,16 @@
+{
+  "title": "地图与地形图 · 初中地理可视化课件",
+  "name": "地图与地形图",
+  "output": "02-地图与地形图.html",
+  "book": "七年级上册",
+  "credit": "高程和影像：USGS、NASA、NOAA",
+  "omit": ["earth_night.jpg", "earth_day_january.jpg"],
+  "scenes": [
+    { "name": "比例尺与缩放", "chapter": "第二章 地图", "section": "第一节 地图的阅读", "file": "scenes/s1-scale.js" },
+    { "name": "方向和图例", "chapter": "第二章 地图", "section": "第一节 地图的阅读", "file": "scenes/s2-direction.js" },
+    { "name": "地图投影", "chapter": "第二章 地图", "section": "第一节 地图的阅读", "file": "scenes/s3-projection.js" },
+    { "name": "等高线的由来", "chapter": "第二章 地图", "section": "第二节 地形图的判读", "file": "scenes/s4-contour.js" },
+    { "name": "地形部位判读", "chapter": "第二章 地图", "section": "第二节 地形图的判读", "file": "scenes/s5-landform.js" },
+    { "name": "分层设色和剖面图", "chapter": "第二章 地图", "section": "第二节 地形图的判读", "file": "scenes/s6-profile.js" }
+  ]
+}
