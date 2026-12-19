@@ -33,7 +33,8 @@ export function createShell({ title, subtitle, credit, scenes, onCover, beforeSt
   const cover = h('section.cover.show', null,
     h('div.credit', null, credit || ''), h('h1', null, title), sub,
     solo ? null : h('div.cover-list', null, scenes.map((s, i) => h('button.cover-card', { type: 'button', onClick: () => shell.go(i, 0) },
-      h('i', null, String(i + 1)), h('b', { html: s.card || s.title }), h('span', null, s.question || '')))));
+      h('i', null, String(i + 1)), h('b', { html: s.card || s.title }), h('span', null, s.question || '')))),
+    solo ? null : h('a.cover-star', { href: 'https://github.com/shanhe-ai/dili-kejian', target: '_blank', rel: 'noopener noreferrer' }, '★ 开源免费《地理课件》（作者：山禾）· 好用欢迎到 GitHub 点个 Star 支持'));
   app.classList.add('in-cover'); // 载入期间不露出下面的操作条
   if (solo) cover.classList.add('solo');
   app.append(canvasLayer, labelLayer, stageUi, brief, bar, cover);

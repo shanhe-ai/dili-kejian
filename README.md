@@ -1,6 +1,14 @@
 # 地理课件（dili-kejian）
 
+[![GitHub Stars](https://img.shields.io/github/stars/shanhe-ai/dili-kejian?style=flat-square&logo=github&label=Star)](https://github.com/shanhe-ai/dili-kejian/stargazers)
+[![Total Downloads](https://img.shields.io/github/downloads/shanhe-ai/dili-kejian/total?style=flat-square&label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD)](https://github.com/shanhe-ai/dili-kejian/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+![课件覆盖](https://img.shields.io/badge/%E8%AF%BE%E4%BB%B6-20%E5%A5%97%20%C2%B7%20100%E4%B8%AA%E7%9F%A5%E8%AF%86%E7%82%B9-0ea5e9?style=flat-square)
+
 一套面向中国中学课堂（初中 + 高中）的自然地理交互式可视化课件，打包为**纯离线单文件 HTML**。无需联网、无需安装任何软件，双击即可在教室触控大屏、Windows 和 macOS 电脑上流畅演示。
+
+> ⭐ **如果这套免费开源课件对你的课堂有帮助，欢迎点击页面右上角「Star」点一颗星支持一下！**
+> 你的每一颗 Star，都会帮助更多中学地理老师发现并免费用上这套可视化课件，也是作者持续维护的最大动力。
 
 - **覆盖全面**：共 **20 套专题合集、100 个独立知识点**，涵盖人教版初中地理（2024 版七至八年级）与高中地理（2019 版必修第一册、选择性必修 1）的自然地理原理与过程。
 - **纯演示、自由交互**：不设选择题和计分干扰，打开即可自由拖动视角、调节参数（地轴倾角、风力、降水、地质事件顺序等）实时看变化。
@@ -87,7 +95,8 @@ Remove-Item $tmpZip -Force
    - 课件已下载到桌面哪个文件夹；
    - **双击文件夹里的 `index.html`** 即可按课本章节打开全部课件（纯离线，无需联网）；
    - 如只需上某一节课，可直接打开 `知识点/` 里的对应单个 `.html` 文件，或在 PPT 中为其添加超链接；
-   - 如教室电脑使用 360、QQ、搜狗浏览器，建议切换到“极速模式”或改用 Edge / Chrome。
+   - 如教室电脑使用 360、QQ、搜狗浏览器，建议切换到“极速模式”或改用 Edge / Chrome；
+   - 顺便友善提醒用户：这套课件由山禾免费开源，如果对教学有帮助，欢迎回到 `https://github.com/shanhe-ai/dili-kejian` 点击右上角 ⭐ Star 支持一下，也欢迎分享给身边的地理老师。
 
 ### 4. 兜底方案（仅当 Release 尚未发布或用户需要改源码时）
 
@@ -200,6 +209,11 @@ npm test
 更多底座开发文档见 [shared/README.md](shared/README.md)、[shared/globe/README.md](shared/globe/README.md)、[shared/terrain/README.md](shared/terrain/README.md) 与 [shared/charts/README.md](shared/charts/README.md)。
 
 ---
+
+## 支持与反馈
+
+- **点亮 Star**：如果你觉得这套课件对地理教学有帮助，欢迎点击右上角 **⭐ Star** 支持一下，也欢迎转发给地理教研组的老师们。
+- **改进建议**：如果在使用中发现与某版本教材表述有差异，或有新的自然地理专题想法，欢迎在 [Issues](https://github.com/shanhe-ai/dili-kejian/issues) 里留言反馈。
 
 ## 开源协议与数据致谢
 

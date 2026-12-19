@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), dist = path.join(root, 'dist');
+const REPO_URL = 'https://github.com/shanhe-ai/dili-kejian';
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 /** 国产双核浏览器看到这两行会自动用“极速模式”（Chromium 内核）打开 */
 export const HEAD = '<meta name="renderer" content="webkit">\n<meta name="force-rendering" content="webkit">';
@@ -99,9 +100,15 @@ ${HEAD}
 <style>${code.trim()}</style>
 </head>
 <body>
+<div class="topbar">
 <p class="brand">${esc(pageTitle)}</p>
+<a class="star-btn" href="${REPO_URL}" target="_blank" rel="noopener noreferrer">★ 好用请到 GitHub 点 Star 支持</a>
+</div>
 ${body}
-${credits ? `<footer>${esc(credits)}</footer>\n` : ''}</body>
+<footer>
+<p class="open-note">开源免费项目《地理课件》（作者：山禾 · MIT 协议）· 如果对您的课堂有帮助，欢迎前往 GitHub 点一颗 ★ Star 支持：<a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">github.com/shanhe-ai/dili-kejian</a></p>
+${credits ? `<p class="credits">${esc(credits)}</p>\n` : ''}</footer>
+</body>
 </html>
 `;
 }
